@@ -532,10 +532,10 @@ function store(k,v){
   catch(e){ return null; }
 }
 
-/* 08-15 lunch, 15-17 snack, 17-20 dinner, 20-08 breakfast */
+/* 09-15 lunch, 15-17 snack, 17-20 dinner, 20-09 breakfast */
 function mealNow(){
  var h = new Date().getHours();
- if(h>=8  && h<15) return "lunch";
+ if(h>=9  && h<15) return "lunch";
  if(h>=15 && h<17) return "snack";
  if(h>=17 && h<20) return "dinner";
  return "breakfast";
