@@ -1,0 +1,81 @@
+{
+  "ontbijt": {
+    "name": "Overnight oats met kwark en zomerfruit",
+    "ingredients": [
+      { "product": "havermout", "amount": 50 },
+      { "product": "magere-kwark", "amount": 140 },
+      { "product": "whey", "amount": 15 },
+      { "product": "zomerfruit", "amount": 100 }
+    ],
+    "prep": [
+      "Avond ervoor: havermout, kwark en whey in een bakje roeren met een scheut water (ca. 60 ml) tot het smeuïg is.",
+      "Zomerfruit er bevroren bovenop, deksel erop, koelkast.",
+      "'s Ochtends omroeren en eten. Kaneel naar smaak.",
+      "Kwark: verdeel de kilo over 7 dagen; het restje op dag 7 mag erbij."
+    ]
+  },
+  "lunch": {
+    "name": "Citroen-knoflook kip met aardappel en broccoli",
+    "ingredients": [
+      { "product": "kipfilet", "amount": 170 },
+      { "product": "aardappelen", "amount": 200 },
+      { "product": "broccoli", "amount": 200 },
+      { "product": "olijfolie", "amount": 14 },
+      { "product": "knoflook", "amount": 1 },
+      { "product": "citroensap", "amount": 1 },
+      { "product": "paprikapoeder", "amount": 1 },
+      { "product": "oregano", "amount": 1 }
+    ],
+    "prep": [
+      "Weeg 14 g olie af in de kom. Olie is 9 kcal per gram, dus geen lepel op het oog.",
+      "Aardappel in blokjes (schil mag blijven). Met een derde van de olie, paprikapoeder, zout en peper in de airfryer: 200 °C, 12 min.",
+      "Kipfilet in reepjes. Met de rest van de olie, geperste knoflook, oregano, zout en peper erdoor; na de 12 min 8 min meebakken tot gaar, halverwege schudden.",
+      "Broccoli in dezelfde 8 min in de magnetron: 200 g bevroren met 2 el water, afgedekt, 5-6 min op 800 W.",
+      "Alles in één kom, citroensap eroverheen. Eén airfryermand en één kom afwassen."
+    ]
+  },
+  "diner": {
+    "name": "Kipdij roerbak met paprika, ui, edamame en aardappel",
+    "ingredients": [
+      { "product": "kipdijfilet", "amount": 220 },
+      { "product": "aardappelen", "amount": 225 },
+      { "product": "ui", "amount": 140 },
+      { "product": "paprika-rood", "amount": 1 },
+      { "product": "edamame", "amount": 75 },
+      { "product": "sojasaus", "amount": 1 },
+      { "product": "sesamolie", "amount": 9 },
+      { "product": "knoflook", "amount": 1 },
+      { "product": "gember", "amount": 1 },
+      { "product": "chilivlokken", "amount": 1 }
+    ],
+    "prep": [
+      "Aardappel in blokjes in de airfryer: 200 °C, 15 min, zonder olie (de kipdij levert het vet).",
+      "Wok of grote koekenpan heet. Kipdij in stukken, 5 min bakken tot bruin, geen olie nodig.",
+      "Ui in halve ringen en paprika in reepjes erbij, 4 min.",
+      "Edamame (bevroren), geperste knoflook, geraspte gember en chilivlokken erbij, 2 min.",
+      "Sojasaus en 9 g afgewogen sesamolie erdoor, aardappelblokjes erdoor scheppen, 1 min. Eén pan, één airfryermand."
+    ]
+  },
+  "snack1": {
+    "name": "Hüttenkäse op rijstwafels",
+    "ingredients": [
+      { "product": "huttenkase", "amount": 110 },
+      { "product": "rijstwafels", "amount": 2 }
+    ],
+    "prep": [
+      "2 rijstwafels, hüttenkäse erop, zwarte peper. Optioneel een paar reepjes paprika van het diner.",
+      "Een bakje van 400 g is 3,5 porties; het restje mag in de laatste portie."
+    ]
+  },
+  "snack2": {
+    "name": "Skyr met whey en banaan",
+    "ingredients": [
+      { "product": "skyr", "amount": 140 },
+      { "product": "whey", "amount": 10 },
+      { "product": "banaan", "amount": 1 }
+    ],
+    "prep": [
+      "Whey door de skyr roeren tot glad, banaan in plakjes erdoor. Na de training of 's avonds."
+    ]
+  }
+}

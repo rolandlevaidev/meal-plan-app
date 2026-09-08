@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Meal Plan tests</title>
+<style>body{font:14px/1.5 ui-monospace,monospace;padding:1rem}.ok{color:#2a7}.fail{color:#c33}pre{margin:0 0 0 2rem;white-space:pre-wrap}</style>
+</head><body><h1>Meal Plan tests</h1><div id="out">running…</div>
+<script type="module">
+  import results from './tests.mjs';
+  const out = document.getElementById('out');
+  const fail = results.filter(r => !r.ok).length;
+  out.innerHTML = `<p><b>${results.length - fail}/${results.length} passed</b></p>` +
+    results.map(r => `<div class="${r.ok ? 'ok' : 'fail'}">${r.ok ? 'ok  ' : 'FAIL'} ${r.name}${r.ok ? '' : `<pre>${r.error}</pre>`}</div>`).join('');
+</script></body></html>

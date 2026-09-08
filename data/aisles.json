@@ -1,0 +1,7 @@
+[
+  { "id": "groente", "name": "Groente & Fruit" },
+  { "id": "vlees", "name": "Vlees" },
+  { "id": "zuivel", "name": "Zuivel" },
+  { "id": "houdbaar", "name": "Houdbaar" },
+  { "id": "diepvries", "name": "Diepvries" }
+]
