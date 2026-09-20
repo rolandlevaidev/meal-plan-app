@@ -2,69 +2,72 @@
   "ontbijt": {
     "name": "Overnight oats met kwark en zomerfruit",
     "ingredients": [
-      { "product": "havermout", "amount": 50 },
+      { "product": "havermout", "amount": 100 },
       { "product": "magere-kwark", "amount": 140 },
       { "product": "whey", "amount": 15 },
       { "product": "zomerfruit", "amount": 100 }
     ],
     "prep": [
-      "Avond ervoor: havermout, kwark en whey in een bakje roeren met een scheut water (ca. 60 ml) tot het smeuïg is.",
+      "Avond ervoor: 100 g havermout, 140 g kwark en 15 g whey in een ruim bakje roeren met ca. 150 ml water. Voeg zo nodig wat extra water toe: de havermout neemt het 's nachts op.",
       "Zomerfruit er bevroren bovenop, deksel erop, koelkast.",
       "'s Ochtends omroeren en eten. Kaneel naar smaak.",
-      "Kwark: verdeel de kilo over 7 dagen; het restje op dag 7 mag erbij."
+      "Kwark: verdeel de kilo over 7 dagen; het restje op dag 7 mag erbij. Bewaar afgedekt en gekoeld met een schone lepel en volg de houdbaarheid na openen op de verpakking."
     ]
   },
   "lunch": {
     "name": "Citroen-knoflook kip met aardappel en broccoli",
     "ingredients": [
-      { "product": "kipfilet", "amount": 170 },
-      { "product": "aardappelen", "amount": 200 },
-      { "product": "broccoli", "amount": 200 },
-      { "product": "olijfolie", "amount": 14 },
-      { "product": "knoflook", "amount": 1 },
-      { "product": "citroensap", "amount": 1 },
+      { "product": "aardappelen", "amount": 140 },
+      { "product": "olijfolie", "amount": 10 },
       { "product": "paprikapoeder", "amount": 1 },
-      { "product": "oregano", "amount": 1 }
+      { "product": "kipfilet", "amount": 170 },
+      { "product": "knoflook", "amount": 1 },
+      { "product": "oregano", "amount": 1 },
+      { "product": "broccoli", "amount": 200 },
+      { "product": "citroensap", "amount": 1 }
     ],
     "prep": [
-      "Weeg 14 g olie af in de kom. Olie is 9 kcal per gram, dus geen lepel op het oog.",
-      "Aardappel in blokjes (schil mag blijven). Met een derde van de olie, paprikapoeder, zout en peper in de airfryer: 200 °C, 12 min.",
-      "Kipfilet in reepjes. Met de rest van de olie, geperste knoflook, oregano, zout en peper erdoor; na de 12 min 8 min meebakken tot gaar, halverwege schudden.",
+      "Weeg 10 g olijfolie af voor deze lunch. Bij het diner gebruik je apart 3 g. Verdeel de kilo aardappelen over 7 lunches; de laatste lunch krijgt het restje van 20 g erbij.",
+      "Aardappel in kleine, gelijke blokjes (schil mag blijven). Met ongeveer een derde van de olie, paprikapoeder en peper in de airfryer: 200 °C, ca. 12 min.",
+      "Kipfilet in reepjes. Meng met de rest van de olie, geperste knoflook en oregano. Voeg toe aan de aardappel en bak ca. 8 min verder; halverwege schudden. Controleer dat de kip helemaal gaar is (75 °C gedurende 30 seconden in het dikste stukje); bak zo nodig langer.",
       "Broccoli in dezelfde 8 min in de magnetron: 200 g bevroren met 2 el water, afgedekt, 5-6 min op 800 W.",
-      "Alles in één kom, citroensap eroverheen. Eén airfryermand en één kom afwassen."
+      "Alles in één kom, citroensap eroverheen. Proef; extra zout is optioneel. Eén airfryermand en één kom afwassen."
     ]
   },
   "diner": {
-    "name": "Kipdij roerbak met paprika, ui, edamame en aardappel",
+    "name": "Pittige citroen-gemberkip met paprika en edamame",
     "ingredients": [
+      { "product": "edamame", "amount": 75 },
       { "product": "kipdijfilet", "amount": 220 },
-      { "product": "aardappelen", "amount": 225 },
+      { "product": "olijfolie", "amount": 3 },
       { "product": "ui", "amount": 140 },
       { "product": "paprika-rood", "amount": 1 },
-      { "product": "edamame", "amount": 75 },
-      { "product": "sojasaus", "amount": 1 },
-      { "product": "sesamolie", "amount": 9 },
-      { "product": "knoflook", "amount": 1 },
-      { "product": "gember", "amount": 1 },
-      { "product": "chilivlokken", "amount": 1 }
+      { "product": "knoflook", "amount": 2 },
+      { "product": "gember", "amount": 2 },
+      { "product": "chilivlokken", "amount": 1 },
+      { "product": "sojasaus", "amount": 2 },
+      { "product": "sesamolie", "amount": 3 },
+      { "product": "citroensap", "amount": 1 }
     ],
     "prep": [
-      "Aardappel in blokjes in de airfryer: 200 °C, 15 min, zonder olie (de kipdij levert het vet).",
-      "Wok of grote koekenpan heet. Kipdij in stukken, 5 min bakken tot bruin, geen olie nodig.",
-      "Ui in halve ringen en paprika in reepjes erbij, 4 min.",
-      "Edamame (bevroren), geperste knoflook, geraspte gember en chilivlokken erbij, 2 min.",
-      "Sojasaus en 9 g afgewogen sesamolie erdoor, aardappelblokjes erdoor scheppen, 1 min. Eén pan, één airfryermand."
+      "Zet alles klaar (totaal ca. 25 min): ui en paprika in dunne reepjes, 2 tenen knoflook fijnhakken, 2 plakjes gember (ca. 10 g) fijnraspen. Verdeel de bruikbare inhoud van de zak uien over 7 diners; 140 g is een richtgewicht en na pellen kan het iets minder zijn. Weeg 3 g olijfolie en 3 g sesamolie apart af. Houd 2 el gewone sojasaus en 1 el citroensap klaar; gebruik gewone sojasaus, geen ketjap manis.",
+      "Verwarm de 75 g edamame volgens de verpakking in de magnetron of kook kort volgens de verpakking. Laat goed uitlekken. Zo komt er geen ijswater in de roerbak.",
+      "Dep de kip droog met keukenpapier en snijd in hapklare stukken. Verhit een brede koekenpan op middelhoog tot hoog vuur met de 3 g olijfolie (laat een antiaanbakpan niet roken). Leg de kip in één laag; bak zo nodig in twee rondes. Laat de eerste kant ca. 2 min met rust voor een bruin korstje, keer en bak verder tot gaar, ca. 6-8 min totaal. Controleer 75 °C gedurende 30 seconden in het dikste stukje. Leg op een schoon bord; laat het bakvet in de pan.",
+      "Bak ui en paprika in diezelfde pan ca. 4-5 min tot ze bruine randjes hebben. Schep af en toe om. Wordt het te vol, bak dan in twee rondes; voeg geen extra olie toe.",
+      "Zet het vuur iets lager. Maak ruimte midden in de pan en bak knoflook, gember en chilivlokken ca. 30 seconden mee tot ze geuren. Laat de knoflook niet donker worden. Voeg edamame en gare kip toe.",
+      "Voeg de sojasaus toe, roer de bruine aanbaksels los en schep 30-60 seconden om tot de saus het eten dun bedekt. Alleen als de pan droog is: 1 el water erbij. Laat geen plas saus achter.",
+      "Vuur uit: roer de 3 g sesamolie en 1 el citroensap erdoor. Proef voor je extra zout toevoegt. De citroen geeft frisheid; de sesamolie blijft geurig. Geen aardappelen nodig. Eén koekenpan, één magnetronkom en één bord."
     ]
   },
   "snack1": {
     "name": "Hüttenkäse op rijstwafels",
     "ingredients": [
-      { "product": "huttenkase", "amount": 110 },
-      { "product": "rijstwafels", "amount": 2 }
+      { "product": "rijstwafels", "amount": 2 },
+      { "product": "huttenkase", "amount": 110 }
     ],
     "prep": [
       "2 rijstwafels, hüttenkäse erop, zwarte peper. Optioneel een paar reepjes paprika van het diner.",
-      "Een bakje van 400 g is 3,5 porties; het restje mag in de laatste portie."
+      "Maak het eerste bakje van 400 g op voordat je het tweede opent. Verdeel 800 g over de week; het restje van 30 g mag in een laatste portie. Bewaar gekoeld en volg de houdbaarheid na openen op de verpakking."
     ]
   },
   "snack2": {
@@ -75,7 +78,7 @@
       { "product": "banaan", "amount": 1 }
     ],
     "prep": [
-      "Whey door de skyr roeren tot glad, banaan in plakjes erdoor. Na de training of 's avonds."
+      "Skyr in een bakje scheppen. Whey erdoor roeren tot glad, banaan in plakjes erdoor. Na de training of 's avonds."
     ]
   }
 }

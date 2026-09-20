@@ -6,9 +6,9 @@
     "price": 8.29, "unitPrice": 13.82, "unitPriceUnit": "kg",
     "aisle": "vlees",
     "url": "https://www.ah.nl/producten/product/wi533079",
-    "nutrition": { "kcal": 114, "protein": 25, "carbs": 0, "sugars": 0, "fat": 1.2, "satFat": 0.5, "fibre": 0, "salt": 0.1 },
-    "micros": { "vitA_ug": 9, "vitD_ug": 0, "vitE_mg": 0.56, "vitK_ug": 8.4, "vitC_mg": 0, "vitB1_mg": 0.094, "vitB2_mg": 0.177, "vitB3_mg": 9.6, "vitB6_mg": 0.81, "folate_ug": 9, "vitB12_ug": 0.21, "calcium_mg": 5, "iron_mg": 0.37, "magnesium_mg": 28, "phosphorus_mg": 213, "potassium_mg": 334, "sodium_mg": 45, "zinc_mg": 0.68, "copper_mg": 0.04, "selenium_ug": 23, "iodine_ug": 6, "ala_g": 0.009, "epa_g": 0.003, "dha_g": 0.004 },
-    "notes": "Macros: AH label via AH API 2026-09-08 (wi533079). Label lists 1.6 g fibre per 100 g, which is a label error (meat contains no fibre); set to 0. Cross-check NEVO kipfilet rauw: 100 kcal, 22.8 g P, 0.9 g F (AH is 14% higher in kcal/protein; plausible for lean fillet, label kept). Micros: USDA SR 171077 chicken breast skinless raw; iodine 6 µg from NICE (BE) iodine table. 2 packs = 1200 g = 170 g/day; the 10 g left at the end of the week goes into the last portion."
+    "nutrition": { "kcal": 111, "protein": 25, "carbs": 0, "sugars": 0, "fat": 1.2, "satFat": 0.5, "fibre": 0, "salt": 0.1 },
+    "micros": { "vitA_ug": 9, "vitD_ug": 0, "vitE_mg": 0.56, "vitK_ug": 8.4, "vitC_mg": 0, "vitB1_mg": 0.094, "vitB2_mg": 0.177, "vitB3_mg": 9.6, "vitB6_mg": 0.81, "folate_ug": 9, "vitB12_ug": 0.21, "calcium_mg": 5, "iron_mg": 0.37, "magnesium_mg": 28, "phosphorus_mg": 213, "potassium_mg": 334, "zinc_mg": 0.68, "copper_mg": 0.04, "selenium_ug": 23, "iodine_ug": 6, "ala_g": 0.009, "epa_g": 0.003, "dha_g": 0.004 },
+    "notes": "Macros rechecked against AH product page wi533079 on 2026-09-20: 111 kcal and 0 g fibre; this replaces the earlier 114 kcal / erroneous fibre field. Use raw weight and this actual product, not a generic cooked-chicken entry. Micros remain generic USDA SR 171077 estimates, with estimated iodine from NICE, not measurements of this pack or cooked intake. Sodium is derived from label salt by the analysis. 2 packs = 1200 g: 170 g/day plus the 10 g remainder in the last lunch."
   },
   {
     "id": "kipdijfilet",
@@ -18,19 +18,19 @@
     "aisle": "vlees",
     "url": "https://www.ah.nl/producten/product/wi531848",
     "nutrition": { "kcal": 155, "protein": 19, "carbs": 0, "sugars": 0, "fat": 8.7, "satFat": 3.4, "fibre": 0, "salt": 0.15 },
-    "micros": { "vitA_ug": 7, "vitD_ug": 0, "vitE_mg": 0.18, "vitK_ug": 2.9, "vitC_mg": 0, "vitB1_mg": 0.088, "vitB2_mg": 0.196, "vitB3_mg": 5.57, "vitB6_mg": 0.452, "folate_ug": 4, "vitB12_ug": 0.61, "calcium_mg": 7, "iron_mg": 0.81, "magnesium_mg": 23, "phosphorus_mg": 185, "potassium_mg": 242, "sodium_mg": 95, "zinc_mg": 1.59, "copper_mg": 0.062, "selenium_ug": 22.9, "iodine_ug": 6, "ala_g": 0.027, "epa_g": 0.002, "dha_g": 0.007 },
-    "notes": "Macros: AH label via AH API 2026-09-08 (wi531848); label fibre 0.5 g set to 0 (meat). Cross-check USDA thigh meat only raw: 121 kcal, 19.7 g P, 4.1 g F — AH thigh fillet has 2x the fat; Dutch dijfilet keeps more fat than USDA trimmed thigh, label kept because it is the product eaten. Micros: USDA SR thigh meat only raw; iodine assumed as chicken breast (NICE table). 2 packs = 1540 g = 220 g/day."
+    "micros": { "vitA_ug": 7, "vitD_ug": 0, "vitE_mg": 0.18, "vitK_ug": 2.9, "vitC_mg": 0, "vitB1_mg": 0.088, "vitB2_mg": 0.196, "vitB3_mg": 5.57, "vitB6_mg": 0.452, "folate_ug": 4, "vitB12_ug": 0.61, "calcium_mg": 7, "iron_mg": 0.81, "magnesium_mg": 23, "phosphorus_mg": 185, "potassium_mg": 242, "zinc_mg": 1.59, "copper_mg": 0.062, "selenium_ug": 22.9, "iodine_ug": 6, "ala_g": 0.027, "epa_g": 0.002, "dha_g": 0.007 },
+    "notes": "AH wi531848 macros rechecked 2026-09-20; label fibre 0.5 g modelled as 0 for plain meat. Generic USDA raw thigh has 121 kcal, 19.7 g protein and 4.1 g fat; this is a materially different composition, so the actual AH product's 155 kcal and 8.7 g fat are retained. Micros remain USDA raw-thigh proxies; iodine assumed as chicken breast (NICE table), not verified for this pack. 2 packs = 1540 g = 220 g/day."
   },
   {
     "id": "aardappelen",
     "nl": "Aardappelen iets kruimig", "en": "Potatoes, slightly floury",
-    "pack": 3000, "unit": "g", "fresh": true,
-    "price": 3.85, "unitPrice": 1.28, "unitPriceUnit": "kg",
+    "pack": 1000, "unit": "g", "fresh": true,
+    "price": 1.29, "unitPrice": 1.29, "unitPriceUnit": "kg",
     "aisle": "groente",
-    "url": "https://www.ah.nl/producten/product/wi96049",
-    "nutrition": { "kcal": 88, "protein": 2, "carbs": 19, "sugars": 1, "fat": 0, "satFat": 0, "fibre": 1.8, "salt": 0 },
-    "micros": { "vitA_ug": 0, "vitD_ug": 0, "vitE_mg": 0.01, "vitK_ug": 2, "vitC_mg": 19.7, "vitB1_mg": 0.081, "vitB2_mg": 0.032, "vitB3_mg": 1.06, "vitB6_mg": 0.297, "folate_ug": 15, "vitB12_ug": 0, "calcium_mg": 12, "iron_mg": 0.81, "magnesium_mg": 23, "phosphorus_mg": 57, "potassium_mg": 425, "sodium_mg": 6, "zinc_mg": 0.31, "copper_mg": 0.11, "selenium_ug": 0.4, "iodine_ug": 1, "ala_g": 0.009 },
-    "notes": "Macros: AH label via AH API 2026-09-08 (wi96049), raw. Cross-check USDA potatoes flesh and skin raw: 77 kcal, 17.5 g C, 2.1 g fibre (AH +14% kcal; Dutch floury varieties are starchier, label kept). Micros: USDA SR 170026; AH label agrees (C 14 mg, B6 0.3 mg, K 450 mg). Iodine NICE. 1 bag = 425 g/day (200 g lunch + 225 g dinner); the 25 g left at the end of the week (one small potato) goes into the last dinner."
+    "url": "https://www.ah.nl/producten/product/wi111388/ah-iets-kruimige-aardappelen",
+    "nutrition": { "kcal": 88, "protein": 2, "carbs": 19, "sugars": 1, "fat": 0, "satFat": 0, "fibre": 2, "salt": 0 },
+    "micros": { "vitA_ug": 0, "vitD_ug": 0, "vitE_mg": 0.01, "vitK_ug": 2, "vitC_mg": 14, "vitB1_mg": 0.081, "vitB2_mg": 0.032, "vitB3_mg": 1.06, "vitB6_mg": 0.3, "folate_ug": 15, "vitB12_ug": 0, "calcium_mg": 12, "iron_mg": 0.81, "magnesium_mg": 23, "phosphorus_mg": 57, "potassium_mg": 450, "zinc_mg": 0.31, "copper_mg": 0.11, "selenium_ug": 0.4, "iodine_ug": 1, "ala_g": 0.009 },
+    "notes": "Switched to AH Iets kruimige aardappelen 1 kg, wi111388: pack, price and label checked 2026-09-20. Nutrition is per 100 g raw, fibre 2 g. Vitamin C 14 mg, B6 0.3 mg and potassium 450 mg use this label; other micros remain generic USDA SR 170026 / NICE estimates before cooking losses. 140 g in each lunch = 980 g/week; add the remaining 20 g to the final lunch. No dinner potatoes."
   },
   {
     "id": "ui",
@@ -40,8 +40,8 @@
     "aisle": "groente",
     "url": "https://www.ah.nl/producten/product/wi4083",
     "nutrition": { "kcal": 38, "protein": 1.3, "carbs": 6.3, "sugars": 4.5, "fat": 0.2, "satFat": 0.1, "fibre": 2.7, "salt": 0 },
-    "micros": { "vitA_ug": 0, "vitD_ug": 0, "vitE_mg": 0.02, "vitK_ug": 0.4, "vitC_mg": 7.4, "vitB1_mg": 0.046, "vitB2_mg": 0.027, "vitB3_mg": 0.116, "vitB6_mg": 0.12, "folate_ug": 19, "vitB12_ug": 0, "calcium_mg": 23, "iron_mg": 0.21, "magnesium_mg": 10, "phosphorus_mg": 29, "potassium_mg": 146, "sodium_mg": 4, "zinc_mg": 0.17, "copper_mg": 0.04, "selenium_ug": 0.5, "ala_g": 0.004 },
-    "notes": "Macros: AH label via AH API 2026-09-08 (wi4083). Cross-check USDA onions raw: 40 kcal, 9.3 g C, 1.7 g fibre — AH label has fewer carbs and more fibre (Dutch NEVO-style split); kept. Micros: USDA SR 170000. 1 kg net = 140 g/day (one medium-large onion); the 20 g left at the end of the week goes into the last dinner."
+    "micros": { "vitA_ug": 0, "vitD_ug": 0, "vitE_mg": 0.02, "vitK_ug": 0.4, "vitC_mg": 7.4, "vitB1_mg": 0.046, "vitB2_mg": 0.027, "vitB3_mg": 0.116, "vitB6_mg": 0.12, "folate_ug": 19, "vitB12_ug": 0, "calcium_mg": 23, "iron_mg": 0.21, "magnesium_mg": 10, "phosphorus_mg": 29, "potassium_mg": 146, "zinc_mg": 0.17, "copper_mg": 0.04, "selenium_ug": 0.5, "ala_g": 0.004 },
+    "notes": "AH wi4083 label rechecked 2026-09-20: 38 kcal, 6.3 g carbohydrate and 2.7 g fibre, retained. Micros remain generic USDA SR 170000 estimates. A 1 kg bag includes skins: 140 g/day and the 20 g weekly remainder are planning approximations, not guaranteed edible yield. Divide the usable contents after peeling across seven dinners; any small edible remainder can join the last dinner. Do not buy another bag merely to hit the estimated weight."
   },
   {
     "id": "paprika-rood",
@@ -51,7 +51,7 @@
     "aisle": "groente",
     "url": "https://www.ah.nl/producten/product/wi4117",
     "nutrition": { "kcal": 24, "protein": 0.8, "carbs": 3.8, "sugars": 3.8, "fat": 0.1, "satFat": 0, "fibre": 2.1, "salt": 0 },
-    "micros": { "vitA_ug": 157, "vitD_ug": 0, "vitE_mg": 1.6, "vitK_ug": 4.9, "vitC_mg": 128, "vitB1_mg": 0.054, "vitB2_mg": 0.085, "vitB3_mg": 0.98, "vitB6_mg": 0.29, "folate_ug": 46, "vitB12_ug": 0, "calcium_mg": 7, "iron_mg": 0.43, "magnesium_mg": 12, "phosphorus_mg": 26, "potassium_mg": 211, "sodium_mg": 4, "zinc_mg": 0.25, "copper_mg": 0.02 },
+    "micros": { "vitA_ug": 157, "vitD_ug": 0, "vitE_mg": 1.6, "vitK_ug": 4.9, "vitC_mg": 128, "vitB1_mg": 0.054, "vitB2_mg": 0.085, "vitB3_mg": 0.98, "vitB6_mg": 0.29, "folate_ug": 46, "vitB12_ug": 0, "calcium_mg": 7, "iron_mg": 0.43, "magnesium_mg": 12, "phosphorus_mg": 26, "potassium_mg": 211, "zinc_mg": 0.25, "copper_mg": 0.02 },
     "notes": "Sold per piece; price 2026-09-08 €1.09 (was on 1+1 bonus). Macros: AH label of AH Paprika mix (wi41194), same product class; the per-piece page carries no table. Cross-check USDA red pepper raw: 26 kcal, 6 g C, 2.1 g fibre. Micros: USDA SR 170108 (label vit C 124 mg agrees). 150 g edible per pepper assumed (AH peppers ~180 g whole minus stem/seeds); weigh one to confirm. Cheaper alternative: AH Paprika mix 3 st €1.99, but 3-packs do not divide into 7 days."
   },
   {
@@ -62,7 +62,7 @@
     "aisle": "groente",
     "url": "https://www.ah.nl/producten/product/wi197393",
     "nutrition": { "kcal": 91, "protein": 1.1, "carbs": 20, "sugars": 16, "fat": 0.3, "satFat": 0.1, "fibre": 1.9, "salt": 0 },
-    "micros": { "vitA_ug": 3, "vitD_ug": 0, "vitE_mg": 0.1, "vitK_ug": 0.5, "vitC_mg": 8.7, "vitB1_mg": 0.031, "vitB2_mg": 0.073, "vitB3_mg": 0.665, "vitB6_mg": 0.367, "folate_ug": 20, "vitB12_ug": 0, "calcium_mg": 5, "iron_mg": 0.26, "magnesium_mg": 27, "phosphorus_mg": 22, "potassium_mg": 358, "sodium_mg": 1, "zinc_mg": 0.15, "copper_mg": 0.08, "selenium_ug": 1 },
+    "micros": { "vitA_ug": 3, "vitD_ug": 0, "vitE_mg": 0.1, "vitK_ug": 0.5, "vitC_mg": 8.7, "vitB1_mg": 0.031, "vitB2_mg": 0.073, "vitB3_mg": 0.665, "vitB6_mg": 0.367, "folate_ug": 20, "vitB12_ug": 0, "calcium_mg": 5, "iron_mg": 0.26, "magnesium_mg": 27, "phosphorus_mg": 22, "potassium_mg": 358, "zinc_mg": 0.15, "copper_mg": 0.08, "selenium_ug": 1 },
     "notes": "UNCERTAIN PRICE: AH API lists 'Bananen tros' at €1.49 with unit 'Tros'; in store bananas are weighed. €0.30 per banana assumes ~€1.49/kg and ~200 g with peel. Check the shelf. Macros: AH label (wi197393) per 100 g edible; USDA banana raw 89 kcal, 22.8 g C agrees. Micros: USDA SR 173944 (label K 374 mg, B6 0.29 mg agrees). 120 g edible per banana (USDA medium 118 g)."
   },
   {
@@ -73,8 +73,8 @@
     "aisle": "diepvries",
     "url": "https://www.ah.nl/producten/product/wi376520",
     "nutrition": { "kcal": 69, "protein": 1, "carbs": 13, "sugars": 6.9, "fat": 0.3, "satFat": 0.04, "fibre": 5.2, "salt": 0 },
-    "micros": { "vitA_ug": 2, "vitD_ug": 0, "vitE_mg": 0.87, "vitK_ug": 7.8, "vitC_mg": 26.2, "vitB1_mg": 0.032, "vitB2_mg": 0.038, "vitB3_mg": 0.6, "vitB6_mg": 0.055, "folate_ug": 21, "vitB12_ug": 0, "calcium_mg": 25, "iron_mg": 0.69, "magnesium_mg": 22, "phosphorus_mg": 29, "potassium_mg": 151, "sodium_mg": 1, "zinc_mg": 0.42, "copper_mg": 0.09, "selenium_ug": 0.2, "ala_g": 0.126 },
-    "notes": "Macros: AH label via AH API 2026-09-08 (wi376520). Micros: USDA raspberries raw as proxy for a raspberry/blackberry/currant mix (label fibre 5.2 g is consistent with raspberries 6.5 g). Frozen: rolls over to next week. Cheaper but less fibre: AH Zakje blauwe bessen 1 kg €5.99 (2.4 g fibre), aardbeien 1 kg €4.65 (1.1 g)."
+    "micros": { "vitA_ug": 2, "vitD_ug": 0, "vitE_mg": 0.87, "vitK_ug": 7.8, "vitC_mg": 26.2, "vitB1_mg": 0.032, "vitB2_mg": 0.038, "vitB3_mg": 0.6, "vitB6_mg": 0.055, "folate_ug": 21, "vitB12_ug": 0, "calcium_mg": 25, "iron_mg": 0.69, "magnesium_mg": 22, "phosphorus_mg": 29, "potassium_mg": 151, "zinc_mg": 0.42, "copper_mg": 0.09, "selenium_ug": 0.2, "ala_g": 0.126 },
+    "notes": "Macros rechecked against AH wi376520 on 2026-09-20 and unchanged. The label mix is 25% blackcurrant, 20% blueberry, 20% redcurrant, 20% strawberry, 10% blackberry and only 5% raspberry. The inherited raw-raspberry micronutrient proxy is therefore low confidence, not verified composition of this mix. Keep that uncertainty visible; the verified branded macro table takes precedence over a generic berry entry. Frozen stock rolls over."
   },
   {
     "id": "broccoli",
@@ -84,7 +84,7 @@
     "aisle": "diepvries",
     "url": "https://www.ah.nl/producten/product/wi226367",
     "nutrition": { "kcal": 29, "protein": 3, "carbs": 1.8, "sugars": 1.5, "fat": 0.4, "satFat": 0.1, "fibre": 3, "salt": 0 },
-    "micros": { "vitA_ug": 52, "vitD_ug": 0, "vitE_mg": 1.2, "vitK_ug": 81, "vitC_mg": 56, "vitB1_mg": 0.053, "vitB2_mg": 0.096, "vitB3_mg": 0.47, "vitB6_mg": 0.13, "folate_ug": 67, "vitB12_ug": 0, "calcium_mg": 56, "iron_mg": 0.8, "magnesium_mg": 18, "phosphorus_mg": 50, "potassium_mg": 212, "sodium_mg": 24, "zinc_mg": 0.5, "copper_mg": 0.04, "selenium_ug": 2.8, "ala_g": 0.105 },
+    "micros": { "vitA_ug": 52, "vitD_ug": 0, "vitE_mg": 1.2, "vitK_ug": 81, "vitC_mg": 56, "vitB1_mg": 0.053, "vitB2_mg": 0.096, "vitB3_mg": 0.47, "vitB6_mg": 0.13, "folate_ug": 67, "vitB12_ug": 0, "calcium_mg": 56, "iron_mg": 0.8, "magnesium_mg": 18, "phosphorus_mg": 50, "potassium_mg": 212, "zinc_mg": 0.5, "copper_mg": 0.04, "selenium_ug": 2.8, "ala_g": 0.105 },
     "notes": "Macros: AH label via AH API 2026-09-08 (wi226367). Cross-check USDA broccoli frozen unprepared: 26 kcal, 2.8 g P, 3.0 g fibre — agrees. Micros: USDA SR 169968. Frozen, rolls over."
   },
   {
@@ -95,8 +95,8 @@
     "aisle": "diepvries",
     "url": "https://www.ah.nl/producten/product/wi514806",
     "nutrition": { "kcal": 138, "protein": 12, "carbs": 5.6, "sugars": 2.8, "fat": 6.1, "satFat": 0.9, "fibre": 6.2, "salt": 0.03 },
-    "micros": { "vitE_mg": 0.72, "vitK_ug": 31.4, "vitC_mg": 9.7, "vitB1_mg": 0.15, "vitB2_mg": 0.27, "vitB3_mg": 0.93, "vitB6_mg": 0.13, "folate_ug": 303, "calcium_mg": 60, "iron_mg": 2.1, "magnesium_mg": 61, "phosphorus_mg": 161, "potassium_mg": 482, "sodium_mg": 6, "zinc_mg": 1.32, "copper_mg": 0.32 },
-    "notes": "Macros: AH Terra label via AH API 2026-09-08 (wi514806). Cross-check USDA edamame frozen unprepared: 109 kcal, 11.2 g P, 4.7 g F, 4.8 g fibre — agrees within label rounding. REJECTED: Asian Choice edamame 500 g €1.99 (wi565216) claims 0 g fat, impossible for soybeans. Micros: USDA SR 168410. Frozen, rolls over."
+    "micros": { "vitE_mg": 0.72, "vitK_ug": 31.4, "vitC_mg": 9.7, "vitB1_mg": 0.15, "vitB2_mg": 0.27, "vitB3_mg": 0.93, "vitB6_mg": 0.13, "folate_ug": 303, "calcium_mg": 60, "iron_mg": 2.1, "magnesium_mg": 61, "phosphorus_mg": 161, "potassium_mg": 482, "zinc_mg": 1.32, "copper_mg": 0.32 },
+    "notes": "Macros rechecked against AH wi514806 on 2026-09-20: 138 kcal, 12 g protein, 6.1 g fat per 100 g frozen, unchanged. USDA 168410 has 109 kcal: a 27% difference, NOT label rounding; use the actual AH label for macros. Micros are generic estimates; fatty-acid coverage, including ALA, is incomplete and must not be interpreted as zero. Prepare according to the pack and drain before stir-frying. Frozen stock rolls over."
   },
   {
     "id": "magere-kwark",
@@ -106,7 +106,7 @@
     "aisle": "zuivel",
     "url": "https://www.ah.nl/producten/product/wi458995",
     "nutrition": { "kcal": 50, "protein": 8.5, "carbs": 4, "sugars": 4, "fat": 0, "satFat": 0, "fibre": 0, "salt": 0.1 },
-    "micros": { "vitA_ug": 10, "vitD_ug": 0, "vitC_mg": 1, "vitB1_mg": 0.04, "vitB2_mg": 0.3, "vitB6_mg": 0.01, "folate_ug": 10, "vitB12_ug": 0.7, "calcium_mg": 139, "iron_mg": 0, "magnesium_mg": 10, "phosphorus_mg": 100, "potassium_mg": 150, "sodium_mg": 40, "zinc_mg": 0.6, "copper_mg": 0.02, "iodine_ug": 10 },
+    "micros": { "vitA_ug": 10, "vitD_ug": 0, "vitC_mg": 1, "vitB1_mg": 0.04, "vitB2_mg": 0.3, "vitB6_mg": 0.01, "folate_ug": 10, "vitB12_ug": 0.7, "calcium_mg": 139, "iron_mg": 0, "magnesium_mg": 10, "phosphorus_mg": 100, "potassium_mg": 150, "zinc_mg": 0.6, "copper_mg": 0.02, "iodine_ug": 10 },
     "notes": "Macros: label via AH API 2026-09-08 (wi458995), incl. calcium 139 mg. Cross-check NEVO kwark mager: 53 kcal, 9.9 g P, 0.5 g F — De Zaanse Hoeve is 0% fat and slightly lower protein than NEVO average; label kept. Micros: NEVO via voedingswaardetabel.nl (no B3/E/K/Se listed); iodine 10 µg from NICE 'magere plattekaas'. AH Magere kwark 1 kg €2.49 has 9 g P; this one is cheapest per gram protein. 1 tub = 140 g/day; the 20 g left at the end of the week goes into the last bowl."
   },
   {
@@ -117,7 +117,7 @@
     "aisle": "zuivel",
     "url": "https://www.ah.nl/producten/product/wi620846",
     "nutrition": { "kcal": 62, "protein": 11, "carbs": 4, "sugars": 4, "fat": 0.2, "satFat": 0.1, "fibre": 0, "salt": 0.1 },
-    "micros": { "vitA_ug": 1, "vitD_ug": 0, "vitE_mg": 0.01, "vitK_ug": 0, "vitC_mg": 0, "vitB1_mg": 0.023, "vitB2_mg": 0.278, "vitB3_mg": 0.208, "vitB6_mg": 0.063, "folate_ug": 7, "vitB12_ug": 0.75, "calcium_mg": 139, "iron_mg": 0.07, "magnesium_mg": 11, "phosphorus_mg": 135, "potassium_mg": 141, "sodium_mg": 36, "zinc_mg": 0.52, "copper_mg": 0.02, "selenium_ug": 9.7, "iodine_ug": 15 },
+    "micros": { "vitA_ug": 1, "vitD_ug": 0, "vitE_mg": 0.01, "vitK_ug": 0, "vitC_mg": 0, "vitB1_mg": 0.023, "vitB2_mg": 0.278, "vitB3_mg": 0.208, "vitB6_mg": 0.063, "folate_ug": 7, "vitB12_ug": 0.75, "calcium_mg": 139, "iron_mg": 0.07, "magnesium_mg": 11, "phosphorus_mg": 135, "potassium_mg": 141, "zinc_mg": 0.52, "copper_mg": 0.02, "selenium_ug": 9.7, "iodine_ug": 15 },
     "notes": "Macros: label via AH API 2026-09-08 (wi620846), calcium 139 mg from label. Micros: USDA Greek yogurt plain nonfat as proxy (same process: strained skimmed-milk culture); iodine 15 µg estimated between NICE low-fat yoghurt (20) and plattekaas (10). 1 tub = 140 g/day; the 20 g left at the end of the week goes into the last bowl."
   },
   {
@@ -128,7 +128,7 @@
     "aisle": "zuivel",
     "url": "https://www.ah.nl/producten/product/wi67552",
     "nutrition": { "kcal": 88, "protein": 12, "carbs": 1.6, "sugars": 1.6, "fat": 3.7, "satFat": 2.4, "fibre": 0, "salt": 0.77 },
-    "micros": { "vitA_ug": 69, "vitE_mg": 0.08, "vitB1_mg": 0.02, "vitB2_mg": 0.23, "vitB3_mg": 0.09, "vitB6_mg": 0.06, "folate_ug": 10, "vitB12_ug": 0.42, "calcium_mg": 103, "iron_mg": 0.13, "magnesium_mg": 9, "phosphorus_mg": 148, "potassium_mg": 120, "sodium_mg": 321, "zinc_mg": 0.61, "copper_mg": 0.03, "selenium_ug": 15, "iodine_ug": 10 },
+    "micros": { "vitA_ug": 69, "vitE_mg": 0.08, "vitB1_mg": 0.02, "vitB2_mg": 0.23, "vitB3_mg": 0.09, "vitB6_mg": 0.06, "folate_ug": 10, "vitB12_ug": 0.42, "calcium_mg": 103, "iron_mg": 0.13, "magnesium_mg": 9, "phosphorus_mg": 148, "potassium_mg": 120, "zinc_mg": 0.61, "copper_mg": 0.03, "selenium_ug": 15, "iodine_ug": 10 },
     "notes": "Macros: label via AH API 2026-09-08 (wi67552). Cross-check USDA cottage cheese 2%: 84 kcal, 11 g P, 2.3 g F — Danone is 3.7 g fat (4% product); label kept. Micros: USDA Foundation 328841 (folate from SR 172182); iodine NICE plattekaas. 2 tubs = 800 g = 110 g/day (a tub is 3.5 portions); the 30 g left at the end of the week goes into the last portion. Most expensive protein in the plan (€0.79 per 10 g)."
   },
   {
@@ -139,7 +139,7 @@
     "aisle": "houdbaar",
     "url": "https://www.ah.nl/producten/product/wi412903",
     "nutrition": { "kcal": 377, "protein": 9.2, "carbs": 77, "sugars": 1.4, "fat": 2.6, "satFat": 0.5, "fibre": 4.3, "salt": 0.23 },
-    "micros": { "vitE_mg": 1.2, "vitK_ug": 2.2, "vitB1_mg": 0.06, "vitB2_mg": 0.17, "vitB3_mg": 7.8, "vitB6_mg": 0.14, "folate_ug": 21, "calcium_mg": 11, "iron_mg": 1.4, "magnesium_mg": 131, "phosphorus_mg": 360, "potassium_mg": 290, "sodium_mg": 92, "zinc_mg": 3.0, "copper_mg": 0.4, "selenium_ug": 24.6 },
+    "micros": { "vitE_mg": 1.2, "vitK_ug": 2.2, "vitB1_mg": 0.06, "vitB2_mg": 0.17, "vitB3_mg": 7.8, "vitB6_mg": 0.14, "folate_ug": 21, "calcium_mg": 11, "iron_mg": 1.4, "magnesium_mg": 131, "phosphorus_mg": 360, "potassium_mg": 290, "zinc_mg": 3.0, "copper_mg": 0.4, "selenium_ug": 24.6 },
     "notes": "Macros: label via AH API 2026-09-08 (wi412903). Cross-check USDA brown rice cakes plain: 389 kcal, 8.2 g P, 81 g C, 4.2 g fibre — agrees. Micros: USDA SR (sodium from AH salt 0.23 g). One wafel ≈ 9 g (measure), 2 wafels per snack. Pantry, rolls over."
   },
   {
@@ -150,7 +150,7 @@
     "aisle": "houdbaar",
     "url": "https://www.ah.nl/producten/product/wi569985",
     "nutrition": { "kcal": 375, "protein": 14, "carbs": 59, "sugars": 0.7, "fat": 7, "satFat": 1.3, "fibre": 10, "salt": 0.03 },
-    "micros": { "vitA_ug": 0, "vitD_ug": 0, "vitE_mg": 0.42, "vitK_ug": 1.98, "vitC_mg": 0, "vitB1_mg": 0.461, "vitB2_mg": 0.156, "vitB3_mg": 1.125, "vitB6_mg": 0.1, "folate_ug": 32, "vitB12_ug": 0, "calcium_mg": 52, "iron_mg": 4.25, "magnesium_mg": 138, "phosphorus_mg": 410, "potassium_mg": 362, "sodium_mg": 6, "zinc_mg": 3.64, "copper_mg": 0.39, "selenium_ug": 28.9, "ala_g": 0.1 },
+    "micros": { "vitA_ug": 0, "vitD_ug": 0, "vitE_mg": 0.42, "vitK_ug": 1.98, "vitC_mg": 0, "vitB1_mg": 0.461, "vitB2_mg": 0.156, "vitB3_mg": 1.125, "vitB6_mg": 0.1, "folate_ug": 32, "vitB12_ug": 0, "calcium_mg": 52, "iron_mg": 4.25, "magnesium_mg": 138, "phosphorus_mg": 410, "potassium_mg": 362, "zinc_mg": 3.64, "copper_mg": 0.39, "selenium_ug": 28.9, "ala_g": 0.1 },
     "notes": "Macros: label via AH API 2026-09-08 (wi569985). Cross-check USDA oats dry: 379 kcal, 13.2 g P, 6.5 g F, 67.7 g C, 10.1 g fibre — AH carbs are lower because EU labels exclude fibre from carbohydrate; consistent. Micros: USDA SR 173904. Pantry."
   },
   {
@@ -160,9 +160,9 @@
     "price": 29.99, "unitPrice": 29.99, "unitPriceUnit": "kg",
     "aisle": "houdbaar",
     "url": "https://www.myprotein.com/p/sports-nutrition/impact-whey-protein/10530943/",
-    "nutrition": { "kcal": 403, "protein": 80, "carbs": 6.2, "sugars": 4.6, "fat": 7.3, "satFat": 4.9, "fibre": 0, "salt": 0.25 },
-    "micros": { "calcium_mg": 400 },
-    "notes": "NOT AN AH PRODUCT (Peter already owns it). Values per 100 g from the MyProtein label as reported on fatsecret.nl (411 kcal, 80 g P, 7.3 g F, 6.2 g C); kcal, saturates, sugars and salt taken from the manufacturer's current vanilla label from memory — CHECK AGAINST THE TUB. Calcium ~400 mg/100 g typical of whey concentrate, unverified. Price is a typical 1 kg price, not verified."
+    "nutrition": { "kcal": 379, "protein": 72, "carbs": 8.9, "sugars": 5.1, "fat": 5.9, "satFat": 3.6, "fibre": 0, "salt": 0.44 },
+    "micros": {},
+    "notes": "USER'S OWN TUB LABEL confirmed 2026-09-20: 379 kcal, 72 g protein, 8.9 g carbohydrate (5.1 g sugars), 5.9 g fat (3.6 g saturates), 0.44 g salt per 100 g. Matches the current MyProtein vanilla page https://nl.myprotein.com/p/sports-nutrition/impact-whey-protein/10530943/ . Fibre is unlisted and modelled as zero. Calcium is UNKNOWN: removed the unsupported 400 mg/100 g estimate; missing micros are not nutritional zeros. Already owned; historical 1 kg pack and EUR 29.99 cost are unverified shopping assumptions, not the current manufacturer's 900 g offering."
   },
   {
     "id": "olijfolie",
@@ -173,7 +173,7 @@
     "url": "https://www.ah.nl/producten/product/wi54443",
     "nutrition": { "kcal": 900, "protein": 0, "carbs": 0, "sugars": 0, "fat": 100, "satFat": 15.4, "fibre": 0, "salt": 0 },
     "micros": { "vitE_mg": 14.4, "vitK_ug": 60, "ala_g": 0.8 },
-    "notes": "WEIGHED, not spooned: oil is 9 kcal/g and a heaped spoon hides 40 kcal. Label via AH API 2026-09-08 (wi54443) is really per 100 ml (91 g fat per '100 g' = density 0.91), converted here to per 100 g: 900 kcal, 100 g fat, 15.4 g saturates (USDA olive oil agrees: 884 kcal, 100 g fat). Bottle 500 ml = 455 g. Micros: USDA per 100 g. Pantry."
+    "notes": "Weighed in grams: 10 g at lunch plus 3 g for browning dinner chicken, 13 g/day total. AH page wi54443 checked 2026-09-20 explicitly labels 819 kcal / 91 g fat per 100 ml. Converted using approximate density 0.91 g/ml to 900 kcal / 100 g fat per 100 g; a 500 ml bottle is approximately 455 g. This is a volume-to-mass conversion, not a claim that the present label is wrong. Micros remain generic per-100 g estimates. Pantry."
   },
   {
     "id": "sesamolie",
@@ -184,7 +184,7 @@
     "url": "https://www.ah.nl/producten/product/wi496224",
     "nutrition": { "kcal": 900, "protein": 0, "carbs": 0, "sugars": 0, "fat": 100, "satFat": 15.2, "fibre": 0, "salt": 0 },
     "micros": { "vitE_mg": 1.4, "vitK_ug": 13.6, "ala_g": 0.3 },
-    "notes": "WEIGHED, not spooned (9 kcal/g). Label via AH API 2026-09-08 (wi496224) is per 100 ml and is a copy of AH's olive oil table; converted to per 100 g via density 0.92: 900 kcal, 100 g fat, 15.2 g saturates (USDA sesame oil: 884 kcal, 14.2 g saturates). Bottle 250 ml = 230 g. Micros: USDA per 100 g. Pantry."
+    "notes": "Weighed: 3 g/day stirred in after the heat is turned off. AH page wi496224 checked 2026-09-20 lists 828 kcal, 92 g fat, 14 g saturates per 100 ml; it is NOT identical to the current olive-oil table. Converted with approximate density 0.92 g/ml to 900 kcal, 100 g fat, 15.2 g saturates per 100 g; bottle 250 ml approximately 230 g. Generic micros. The AH page does not verify roasting: a toasted sesame oil is an optional future flavour substitution, not silently assumed to be this product."
   },
   {
     "id": "sojasaus",
@@ -194,8 +194,8 @@
     "aisle": "houdbaar",
     "url": "https://www.ah.nl/producten/product/wi496227",
     "nutrition": { "kcal": 87, "protein": 9.7, "carbs": 7.4, "sugars": 3.9, "fat": 0, "satFat": 0, "fibre": 0.8, "salt": 9 },
-    "micros": { "sodium_mg": 3600 },
-    "notes": "Label via AH API 2026-09-08 (wi496227), used per 100 ml. Sodium = salt × 400. 15 ml/day = 1.35 g salt; this is the plan's biggest salt source. Pantry."
+    "micros": {},
+    "notes": "AH wi496227 per-100 ml label rechecked 2026-09-20, unchanged. Dinner uses 2 el (30 ml), contributing 2.7 g salt/day; this is included in the calculated total, unlike extra table salt. Use ordinary soy sauce, not an uncounted swap to ketjap manis. Label notes fermentation alcohol; the difference between label energy and simple P/C/F/fibre arithmetic is not by itself proof of a wrong calorie value. Sodium is derived from label salt by the analysis. Refrigerate after opening according to the bottle."
   },
   {
     "id": "knoflook",
@@ -206,7 +206,7 @@
     "url": "https://www.ah.nl/producten/product/wi4160",
     "nutrition": { "kcal": 158, "protein": 6.4, "carbs": 31, "sugars": 1, "fat": 0.5, "satFat": 0.1, "fibre": 2.1, "salt": 0.05 },
     "micros": { "vitC_mg": 31.2, "vitB6_mg": 1.24, "selenium_ug": 14.2, "calcium_mg": 181, "iron_mg": 1.7, "potassium_mg": 401 },
-    "notes": "Label via AH API 2026-09-08 (wi4160), 2 bulbs. Micros: USDA garlic raw. A bulb ≈ 40 g ≈ 10 cloves; 5 g per meal ≈ 1-2 cloves. Modelled in grams so the app shows 5 g instead of a fraction of a bulb. Keeps for weeks at room temperature, so treated as pantry (2 bulbs last ~2 weeks)."
+    "notes": "AH wi4160 nutrition rechecked 2026-09-20; generic raw-garlic micros. The pack is sold as 2 bulbs; 80 g usable mass is an estimate, not a verified net edible weight. Kitchen measure assumes one clove = 5 g. Plan uses 1 clove at lunch and 2 at dinner (about 15 g/day, 105 g/week). Two estimated packs cover the week; dry, intact bulbs roll over, subject to condition. Actual clove and bulb size varies."
   },
   {
     "id": "gember",
@@ -217,7 +217,7 @@
     "url": "https://www.ah.nl/producten/product/wi104818",
     "nutrition": { "kcal": 82, "protein": 1.8, "carbs": 16, "sugars": 1.7, "fat": 0.8, "satFat": 0.2, "fibre": 2, "salt": 0.03 },
     "micros": {},
-    "notes": "Label via AH API 2026-09-08 (wi104818). 5 g/day; micronutrient contribution negligible at this amount, not tracked. Keeps 3+ weeks in the fridge; one pack lasts ~4 weeks."
+    "notes": "AH wi104818 label rechecked 2026-09-20, unchanged. Dinner now uses 2 slices, modelled as 10 g/day; 150 g is about 15 servings. Weigh to learn the size of a 5 g slice. Micros are not tracked. Refrigerate according to the product guidance; freeze excess ginger in small portions if it will not keep until used."
   },
   {
     "id": "citroensap",
@@ -228,7 +228,7 @@
     "url": "https://www.ah.nl/producten/product/wi398477",
     "nutrition": { "kcal": 27, "protein": 0.4, "carbs": 2, "sugars": 2, "fat": 0.03, "satFat": 0, "fibre": 0.5, "salt": 0.01 },
     "micros": { "vitC_mg": 40 },
-    "notes": "Label via AH API 2026-09-08 (wi398477), used per 100 ml. Replaces half a fresh lemon per day, which left half a lemon over every week; a bottle is 16 days of 1 el and keeps in the fridge. Vitamin C from USDA bottled lemon juice (38.7 mg) rounded."
+    "notes": "AH organic bottled lemon juice wi398477 label rechecked 2026-09-20, unchanged, per 100 ml. Salt 10 mg/100 ml = 0.01 g. Now 1 el at lunch plus 1 el at dinner (30 ml/day, 210 ml/week); 250 ml covers about 8 days. Refrigerate after opening and follow the bottle. Vitamin C remains a rough generic proxy, not confirmed for this processed juice. Organic acids contribute energy, so simple P/C/F/fibre arithmetic need not reproduce the label kcal."
   },
   {
     "id": "paprikapoeder",
@@ -239,7 +239,7 @@
     "url": "https://www.ah.nl/producten/product/wi197977",
     "nutrition": { "kcal": 319, "protein": 14, "carbs": 19, "sugars": 10, "fat": 13, "satFat": 2.1, "fibre": 35, "salt": 0.18 },
     "micros": {},
-    "notes": "Label via AH API 2026-09-08 (wi197977). 2 g/day; micros not tracked (paprika is rich in vitamin A but 2 g adds ~50 µg, a bonus not counted). Pantry, lasts ~3 weeks."
+    "notes": "AH wi197977 nutrition table rechecked 2026-09-20, unchanged. 2 g/day. Micros are unrecorded, including possible vitamin A contribution; no product-specific amount has been verified. Pantry, lasts about 3 weeks."
   },
   {
     "id": "oregano",
@@ -250,7 +250,7 @@
     "url": "https://www.ah.nl/producten/product/wi404122",
     "nutrition": { "kcal": 89, "protein": 2.8, "carbs": 12, "sugars": 0, "fat": 2.5, "satFat": 0.5, "fibre": 3.8, "salt": 0 },
     "micros": {},
-    "notes": "Label via AH API 2026-09-08 (wi404122). The label looks like fresh-herb values (dried oregano is ~265 kcal), but at 1 g/day it is irrelevant. Pantry."
+    "notes": "AH wi404122 table rechecked 2026-09-20 still lists 89 kcal/100 g, suspiciously low for dried oregano (generic dried values around 265 kcal). Retained published value pending the actual jar label; at 1 g/day the calorie uncertainty is around 2 kcal. Micros unrecorded. Pantry."
   },
   {
     "id": "chilivlokken",
@@ -261,6 +261,6 @@
     "url": "https://www.ah.nl/producten/product/wi234759",
     "nutrition": { "kcal": 318, "protein": 12, "carbs": 30, "sugars": 10, "fat": 17, "satFat": 3.3, "fibre": 27, "salt": 0.08 },
     "micros": {},
-    "notes": "AH page has no nutrition table; values are USDA 'Spices, pepper, red or cayenne'. 0.5 g/day, nutritionally irrelevant. Pantry, lasts ~2 months."
+    "notes": "AH page has no nutrition table; exact Verstegen supplier page checked 2026-09-20 confirms 100% chilli but provides no accessible nutrition values. USDA 'Spices, pepper, red or cayenne' remains a provisional proxy, not verified product nutrition. Modelled serving 0.5 g/day contributes 1.59 kcal. Micros unrecorded. Pantry, lasts about 2 months."
   }
 ]

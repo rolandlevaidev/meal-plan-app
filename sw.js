@@ -1,6 +1,6 @@
 // Service worker: precache the app, then serve stale-while-revalidate.
 // Bump CACHE whenever any file changes so old caches are evicted on activate.
-const CACHE = 'mealplan-v5';
+const CACHE = 'mealplan-v7';
 const ASSETS = [
   './',
   './index.html',

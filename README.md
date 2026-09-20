@@ -19,7 +19,8 @@ meal plan, a generated shopping list ordered along your store route, and offline
 ```
 python -m http.server 8080
 ```
-Open <http://localhost:8080/>. Tests: `node test/tests.mjs`, or open <http://localhost:8080/test/test.html>.
+Open <http://localhost:8080/>. Shopping/route tests: `node test/tests.mjs`, or open <http://localhost:8080/test/test.html>.
+Nutrition-report regression tests: `node --test test/nutrition.mjs`.
 
 ## Deploy to GitHub Pages
 
@@ -33,24 +34,34 @@ All paths are relative, so the app works at any sub-path.
 
 | Command | Purpose |
 |---|---|
-| `node tools/analyse.mjs` | Macros per meal and per day against the bands, micronutrients vs reference values, packs, cost and zero-waste ledger. Exits 1 on any FAIL. |
+| `node tools/analyse.mjs` | Meal macros, standard day and average including small fresh-pack remainders, approximate micronutrients with missing-data coverage, packs and cost. Exits 1 on macro-band or fresh-remainder failure; success does not certify nutritional completeness. |
+| `node tools/analyse.mjs --json` | Structured report, including missing micronutrient product IDs. `--days N` accepts 1–31; invalid arguments exit 2. Seven days is the planned fresh-pack horizon. |
 | `node tools/ah.mjs search <query>` / `detail <id>` | Albert Heijn mobile API: prices, pack sizes, label nutrition. |
 | `node tools/usda.mjs search <query>` / `food <id>` | USDA FoodData Central (demo key, low rate limit). |
 
-The written plan with sources, cost and micronutrient suggestions is in `docs/meal-plan.md`.
+The current portions, cooking method and cost are in [docs/meal-plan.md](docs/meal-plan.md).
+Label checks, corrected calculations and remaining uncertainty are in [docs/nutrition-audit-2026-09-20.md](docs/nutrition-audit-2026-09-20.md).
+Project orientation and current decisions are in [docs/codex-notes.md](docs/codex-notes.md).
 
 ## Editing data
 
 - Edit the JSON in `data/`. Every product needs `nutrition` with the eight keys
   `kcal, protein, carbs, sugars, fat, satFat, fibre, salt` (per 100 g / 100 ml). `micros` is a free-form
-  object with keys like `iron_mg`, `vitB12_ug` (per 100 g); it may be `{}`.
+  object with keys like `iron_mg`, `vitB12_ug` on the same per-100 g/ml basis; it may be `{}`.
+  Omit unknown micronutrients rather than assigning zero. Sodium is derived from label salt by the report;
+  do not maintain a separate generic-food sodium value. Oils use converted per-100 g values and are weighed.
 - Ingredient `amount` is in the product's `unit` (`g`, `ml` or `st`), per serving.
+- Keep each meal's `ingredients` array in cooking order: first use in preparation/cooking, with finishing
+  ingredients last. A general gather/chop-everything step does not determine order. List an ingredient used
+  more than once at its first use, with its total amount. Vandaag preserves this order; shopping uses aisle order.
 - Optional `measure: { "label": "el", "per": 15 }` lets ingredient amounts be given in a kitchen measure (teen, tl,
   el, wafels, plakje, snuf) while the pack stays in g/ml; `per` is how many pack units one measure is. The app shows
   the measure in Vandaag and converts to packs for the list.
 - Extra data-only fields the app ignores but `tools/analyse.mjs` uses: `fresh: true` marks a product that must be
-  used up within the shopping period (zero-waste check, ≤ 30 g/week remainder goes into the last portion), and
+  used up within the shopping period (≤ 30 g/ml per product remainder goes into a final portion), and
   `gramsPerUnit` gives the edible grams of one piece for `unit: "st"` products so per-100 g nutrition can be applied.
+- The remainder policy is checked for seven days and contributes to the report's average intake. It does not
+  establish storage safety or exact edible yield after trimming. The app still shows standard meal portions.
 - The app validates on load and shows the offending id if something is wrong.
 - **After any change to app files or data, bump `CACHE` in `sw.js`** (e.g. `mealplan-v2`) so phones
   pick up the new version. The app's Settings screen also has "Controleer op update".
