@@ -1,18 +1,18 @@
 # Meal Plan
 
-A small iOS home-screen web app (plain HTML/CSS/JS, no build step) with a fixed daily
-meal plan, a generated shopping list ordered along your store route, and offline support.
+A small iOS home-screen web app (plain HTML/CSS/JS, no build step) with a weekly dinner rotation,
+a shopping list ordered along your store route, and offline support.
 
 ## Files
 
 | Path | Purpose |
 |---|---|
 | `data/products.json` | Product database: Dutch/English name, pack size, prices, AH URL, nutrition per 100 g, micronutrients |
-| `data/meals.json` | The five daily slots (`ontbijt`, `lunch`, `diner`, `snack1`, `snack2`) with ingredient amounts per serving and prep notes |
+| `data/meals.json` | Breakfast, morning snack, lunch, afternoon snack, rotating dinner and dessert with amounts and prep notes |
 | `data/aisles.json` | Default store route (aisle order) |
 | `js/calc.js`, `js/prompt.js` | Pure logic, covered by `test/tests.mjs` |
 | `js/views/*.js` | The three screens: Lijst, Vandaag, Instellingen |
-| `sw.js` | Service worker: precache + stale-while-revalidate |
+| `sw.js` | Service worker: precaches a single matching version of the app and data |
 
 ## Run locally
 
@@ -34,13 +34,13 @@ All paths are relative, so the app works at any sub-path.
 
 | Command | Purpose |
 |---|---|
-| `node tools/analyse.mjs` | Meal macros, standard day and average including small fresh-pack remainders, approximate micronutrients with missing-data coverage, packs and cost. Exits 1 on macro-band or fresh-remainder failure; success does not certify nutritional completeness. |
-| `node tools/analyse.mjs --json` | Structured report, including missing micronutrient product IDs. `--days N` accepts 1–31; invalid arguments exit 2. Seven days is the planned fresh-pack horizon. |
+| `node tools/analyse.mjs` | Scheduled day totals, averages before and after fresh-pack remainders, approximate micronutrients, packs and cost. Exits 1 on macro-band or fresh-remainder failure. |
+| `node tools/analyse.mjs --json` | Structured report including the schedule and missing nutrient data. `--days N` accepts 1–31. `--start-day N` is 1 for Monday through 7 for Sunday. Defaults to seven days from Monday. Invalid arguments exit 2. |
 | `node tools/ah.mjs search <query>` / `detail <id>` | Albert Heijn mobile API: prices, pack sizes, label nutrition. |
 | `node tools/usda.mjs search <query>` / `food <id>` | USDA FoodData Central (demo key, low rate limit). |
 
-The current portions, cooking method and cost are in [docs/meal-plan.md](docs/meal-plan.md).
-Label checks, corrected calculations and remaining uncertainty are in [docs/nutrition-audit-2026-09-20.md](docs/nutrition-audit-2026-09-20.md).
+The current portions and cooking instructions are in [docs/meal-plan.md](docs/meal-plan.md).
+The [September nutrition audit](docs/nutrition-audit-2026-09-20.md) describes the previous menu and label checks for ingredients carried over.
 Project orientation and current decisions are in [docs/codex-notes.md](docs/codex-notes.md).
 
 ## Editing data
@@ -51,12 +51,16 @@ Project orientation and current decisions are in [docs/codex-notes.md](docs/code
   Omit unknown micronutrients rather than assigning zero. Sodium is derived from label salt by the report;
   do not maintain a separate generic-food sodium value. Oils use converted per-100 g values and are weighed.
 - Ingredient `amount` is in the product's `unit` (`g`, `ml` or `st`), per serving.
+- `diner.rotation` lists seven keys from Monday through Sunday. Each key points to one recipe in
+  `diner.recipes`. Vandaag defaults to the device's weekday. The shopping list starts at **Startdag**
+  and counts the selected number of consecutive days, wrapping to Monday after Sunday.
 - Keep each meal's `ingredients` array in cooking order: first use in preparation/cooking, with finishing
   ingredients last. A general gather/chop-everything step does not determine order. List an ingredient used
   more than once at its first use, with its total amount. Vandaag preserves this order; shopping uses aisle order.
 - Optional `measure: { "label": "el", "per": 15 }` lets ingredient amounts be given in a kitchen measure (teen, tl,
   el, wafels, plakje, snuf) while the pack stays in g/ml; `per` is how many pack units one measure is. The app shows
   the measure in Vandaag and converts to packs for the list.
+- Optional `packLabel` shows labels such as `blik (105 g)` while pack arithmetic uses the stored size and unit.
 - Extra data-only fields the app ignores but `tools/analyse.mjs` uses: `fresh: true` marks a product that must be
   used up within the shopping period (≤ 30 g/ml per product remainder goes into a final portion), and
   `gramsPerUnit` gives the edible grams of one piece for `unit: "st"` products so per-100 g nutrition can be applied.

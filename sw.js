@@ -1,6 +1,6 @@
-// Service worker: precache the app, then serve stale-while-revalidate.
+// Serve the app shell and data from the same precached version.
 // Bump CACHE whenever any file changes so old caches are evicted on activate.
-const CACHE = 'mealplan-v7';
+const CACHE = 'mealplan-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -21,15 +21,17 @@ const ASSETS = [
   './icons/icon-180.png',
   './icons/icon-512.png',
 ];
+const shellUrls = new Set(ASSETS.map(path => new URL(path, self.registration.scope).href));
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  const requests = ASSETS.map(path => new Request(new URL(path, self.registration.scope), { cache: 'reload' }));
+  event.waitUntil(caches.open(CACHE).then(c => c.addAll(requests)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k.startsWith('mealplan-v') && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -37,18 +39,10 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  const url = new URL(req.url);
+  url.search = '';
+  if (!shellUrls.has(url.href)) return;
   event.respondWith(
-    caches.open(CACHE).then(async cache => {
-      const cached = await cache.match(req, { ignoreSearch: true });
-      const network = fetch(req).then(res => {
-        if (res && res.ok) cache.put(req, res.clone());
-        return res;
-      }).catch(() => null);
-      if (cached) { event.waitUntil(network); return cached; }
-      const res = await network;
-      if (res) return res;
-      if (req.mode === 'navigate') return cache.match('./index.html');
-      return new Response('', { status: 504, statusText: 'Offline' });
-    }),
+    caches.open(CACHE).then(async cache => (await cache.match(url.href)) ?? fetch(req)),
   );
 });

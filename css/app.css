@@ -116,6 +116,8 @@ input[type="text"]:focus, select:focus, textarea:focus { outline: 2px solid var(
 textarea.prompt { width: 100%; margin-top: 8px; font: 13px/1.4 ui-monospace, Menlo, monospace; }
 .form { display: flex; gap: 8px; }
 .form input { flex: 1; min-width: 0; }
+.weekday-control { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; color: var(--ink2); font-size: 14px; }
+.weekday-control select { flex: 1; min-width: 0; }
 
 /* ---------- confirm strip ---------- */
 .confirm {

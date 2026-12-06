@@ -1,29 +1,41 @@
 import { el, fmtPrice, fmtQty } from '../dom.js';
-import { listRows, totalPrice, effectiveAisles } from '../calc.js';
-import { state, toggleTick, addExtra, toggleExtra, removeExtra, newWeek } from '../state.js';
+import { listRows, totalPrice, effectiveAisles, weekdayIndex, WEEKDAYS } from '../calc.js';
+import { state, toggleTick, addExtra, toggleExtra, removeExtra, newWeek, setStartDay } from '../state.js';
 
 let confirmingNewWeek = false;
 
-function groupsFor(data) {
+function groupsFor(data, now) {
   const aisles = effectiveAisles(data.aisles, state.aisles);
   return listRows({
     products: data.products, meals: data.meals, days: state.days,
+    startDay: state.startDay ?? weekdayIndex(now),
     aisles, productAisle: state.productAisle, ticks: state.ticks, extras: state.extras,
   });
 }
 
-export function listSubtitle({ data }) {
-  const groups = groupsFor(data);
+export function listSubtitle({ data, now }) {
+  const groups = groupsFor(data, now);
   const rows = groups.flatMap(g => g.rows);
   const done = rows.filter(r => r.ticked).length;
   return `${rows.length} items · ${done} in de kar · ${fmtPrice(totalPrice(groups))}`;
 }
 
-export function renderList({ data, rerender }) {
-  const groups = groupsFor(data);
+export function renderList({ data, now, rerender }) {
+  const groups = groupsFor(data, now);
   const rows = groups.flatMap(g => g.rows);
   const done = rows.filter(r => r.ticked).length;
   const pct = rows.length ? Math.round(done / rows.length * 100) : 0;
+
+  const start = data.meals.diner?.rotation ? el('label', { class: 'weekday-control' },
+    'Startdag',
+    el('select', { onchange: e => {
+      const { value } = e.target;
+      setStartDay(value === '' ? null : Number(value));
+      rerender();
+    } },
+    el('option', { value: '', selected: state.startDay === null }, `Vandaag · ${WEEKDAYS[weekdayIndex(now)]}`),
+    ...WEEKDAYS.map((day, i) => el('option', { value: i, selected: state.startDay === i }, day))),
+  ) : null;
 
   const progress = el('div', { class: 'bar2' },
     el('div', { class: 'prog' }, el('i', { style: `width:${pct}%` })),
@@ -57,7 +69,7 @@ export function renderList({ data, rerender }) {
     el('span', { class: 'tnum' }, fmtPrice(totalPrice(groups))),
   );
 
-  return el('div', {}, progress, confirm,
+  return el('div', {}, start, progress, confirm,
     groups.length ? sections : el('p', { class: 'note' }, 'Geen producten in het maaltijdplan.'),
     total, extras);
 }

@@ -17,6 +17,7 @@ const subtitle = document.getElementById('subtitle');
 const daysSeg = document.getElementById('days');
 const tabs = document.querySelectorAll('nav.tabs button');
 let data = null;
+let renderedDay;
 
 function renderDays() {
   daysSeg.replaceChildren(
@@ -35,10 +36,22 @@ function render() {
   for (const b of tabs) {
     if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   }
-  const ctx = { data, rerender: render };
+  const ctx = { data, now: new Date(), rerender: render };
+  renderedDay = ctx.now.toDateString();
   subtitle.textContent = v.subtitle(ctx);
   root.replaceChildren(v.render(ctx));
 }
+
+function refreshDate() {
+  if (data && new Date().toDateString() !== renderedDay) render();
+}
+
+// Home-screen apps can resume after midnight without reloading the document.
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) refreshDate();
+});
+window.addEventListener('focus', refreshDate);
+window.setInterval(refreshDate, 60_000);
 
 function showError(err) {
   subtitle.textContent = '';
@@ -60,5 +73,11 @@ for (const b of tabs) {
 loadData().then(d => { data = d; render(); }).catch(showError);
 
 if ('serviceWorker' in navigator) {
+  let controller = navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    const next = navigator.serviceWorker.controller;
+    if (controller && next && next !== controller) location.reload();
+    controller = next;
+  });
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 }

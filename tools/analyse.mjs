@@ -1,11 +1,11 @@
 // Analysis only; shares shopping/measure calculations with the app.
-// node tools/analyse.mjs [--days 1..31] [--json]
+// node tools/analyse.mjs [--days 1..31] [--start-day 1..7] [--json]
 // Exit 1: macro or fresh-leftover check failed. Exit 2: invalid arguments.
 import { readFileSync } from 'node:fs';
-import { SLOTS, SLOT_LABELS, weeklyNeeds, packsFor, measurePer, servingUnit } from '../js/calc.js';
+import { SLOTS, SLOT_LABELS, WEEKDAYS, mealsForDay, weeklyNeeds, packsFor, measurePer } from '../js/calc.js';
 
 const args = process.argv.slice(2);
-let days = 7, json = false;
+let days = 7, startDay = 0, json = false;
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--json') json = true;
   else if (args[i] === '--days') {
@@ -13,13 +13,23 @@ for (let i = 0; i < args.length; i++) {
     if (!Number.isInteger(days) || days < 1 || days > 31) {
       console.error('--days must be an integer from 1 to 31.'); process.exit(2);
     }
+  } else if (args[i] === '--start-day') {
+    startDay = Number(args[++i]) - 1;
+    if (!Number.isInteger(startDay) || startDay < 0 || startDay >= WEEKDAYS.length) {
+      console.error('--start-day must be an integer from 1 (Monday) to 7 (Sunday).'); process.exit(2);
+    }
   } else { console.error(`Unknown argument: ${args[i]}`); process.exit(2); }
 }
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const products = read('products.json'), meals = read('meals.json');
 const byId = new Map(products.map(p => [p.id, p]));
-const BANDS = { kcal: [2050, 2130], protein: [180, 200], fat: [55, 65], fibre: [30, Infinity] };
-const KCAL_TARGET = 2090, MJ = KCAL_TARGET * 4.184 / 1000;
+const rotating = !!meals.diner?.rotation;
+// These ranges are plan checks. Older fixed-plan files use their original targets.
+const BANDS = rotating
+  ? { kcal: [1950, 2070], protein: [135, 160], fat: [44, 65], fibre: [30, Infinity] }
+  : { kcal: [2050, 2130], protein: [180, 200], fat: [55, 65], fibre: [30, Infinity] };
+const KCAL_TARGET = rotating ? 2016 : 2090;
+const MJ = KCAL_TARGET * 4.184 / 1000;
 // Dutch adult male references: vitamins/minerals 2018; fatty acids revised July 2026.
 // References mix recommended intakes and AIs; percentages are not diagnoses.
 const REFERENCES = {
@@ -64,13 +74,23 @@ function totalsFor(entries) {
   total.epa_dha_mg = total.epa_g === null && total.dha_g === null ? null : ((total.epa_g ?? 0) + (total.dha_g ?? 0)) * 1000;
   return total;
 }
-const mealReports = {}, entries = [];
-for (const slot of SLOTS) {
-  if (!meals[slot]) continue;
-  const items = entriesFor(meals[slot]);
-  entries.push(...items);
-  mealReports[slot] = totalsFor(items);
+const schedule = [], ingredientTotals = new Map();
+for (let offset = 0; offset < days; offset++) {
+  const weekday = (startDay + offset) % WEEKDAYS.length;
+  const dailyMeals = mealsForDay(meals, weekday);
+  const mealReports = {}, dailyEntries = [];
+  for (const slot of SLOTS) {
+    if (!dailyMeals[slot]) continue;
+    const items = entriesFor(dailyMeals[slot]);
+    dailyEntries.push(...items);
+    mealReports[slot] = totalsFor(items);
+  }
+  schedule.push({ weekday, label: WEEKDAYS[weekday], dinner: dailyMeals.diner?.name ?? null, meals: mealReports, totals: totalsFor(dailyEntries) });
+  for (const { p, amount } of dailyEntries) {
+    ingredientTotals.set(p, (ingredientTotals.get(p) ?? 0) + amount);
+  }
 }
+const entries = Array.from(ingredientTotals, ([p, amount]) => ({ p, amount: amount / days }));
 const day = totalsFor(entries);
 const used = [...new Map(entries.map(({ p }) => [p.id, p])).values()];
 const microCoverage = {};
@@ -82,7 +102,7 @@ for (const key of Object.keys(REFERENCES)) {
     recordedProducts: used.length - missingProducts.length, totalProducts: used.length, missingProducts,
   };
 }
-const needs = weeklyNeeds(meals, days, products), shopping = [], freshLeftovers = [], failures = [];
+const needs = weeklyNeeds(meals, days, products, startDay), shopping = [], freshLeftovers = [], failures = [];
 const averageEntries = [...entries];
 let cost = 0;
 for (const p of products) {
@@ -114,24 +134,27 @@ for (const [basis, totals] of Object.entries({ nominal: day, average })) {
   }
   if (totals.sodium_mg > 2400) upperFlags.push({ basis, nutrient: 'sodium_mg', value: totals.sodium_mg, limit: 2400, type: 'salt guideline' });
 }
-const report = { days, kcalTarget: KCAL_TARGET, bands: BANDS, day, meals: mealReports, average, freshLeftovers, microCoverage, references: REFERENCES, upperFlags, shopping, cost, failures, warnings };
+const report = { days, startDay: startDay + 1, kcalTarget: KCAL_TARGET, bands: BANDS, day, meals: schedule[0].meals, schedule, average, freshLeftovers, microCoverage, references: REFERENCES, upperFlags, shopping, cost, failures, warnings };
 if (json) console.log(JSON.stringify(report, null, 2));
 else {
   const r1 = n => Math.round(n * 10) / 10;
   const pad = (s, n) => String(s).padStart(n);
-  const macroRow = (label, t) => pad(label, 10) + ['kcal', 'protein', 'fat', 'carbs', 'fibre', 'salt'].map(k => pad(k === 'kcal' ? Math.round(t[k]) : r1(t[k]), 7)).join('');
-  console.log(`\n=== Macros per meal (${days}-day plan) ===`);
-  console.log(pad('meal', 10) + ['kcal', 'P', 'F', 'C', 'fibre', 'salt'].map(k => pad(k, 7)).join('') + '   ingredients');
-  for (const [slot, t] of Object.entries(mealReports)) {
-    const ingredients = meals[slot].ingredients.map(i => `${byId.get(i.product).nl.split(' ')[0]} ${i.amount} ${servingUnit(byId.get(i.product))}`).join(', ');
-    console.log(macroRow(SLOT_LABELS[slot], t) + '   ' + ingredients);
+  const macroRow = (label, t) => pad(label, 21) + ['kcal', 'protein', 'fat', 'carbs', 'fibre', 'salt'].map(k => pad(k === 'kcal' ? Math.round(t[k]) : r1(t[k]), 7)).join('');
+  console.log(`\n=== Macros (${days} days from ${WEEKDAYS[startDay]}) ===`);
+  console.log(pad('meal/day', 21) + ['kcal', 'P', 'F', 'C', 'fibre', 'salt'].map(k => pad(k, 7)).join(''));
+  for (const [slot, t] of Object.entries(schedule[0].meals)) {
+    if (!rotating || slot !== 'diner') console.log(macroRow(SLOT_LABELS[slot], t));
   }
-  console.log(macroRow('NOMINAL', day));
+  if (rotating) {
+    console.log('\nScheduled day totals (standard portions):');
+    for (const s of schedule.slice(0, WEEKDAYS.length)) console.log(macroRow(s.label, s.totals) + `   ${s.dinner ?? ''}`);
+  }
+  console.log(macroRow('BASE AVG', day) + '   before fresh-pack remainders');
   console.log(macroRow('AVERAGE', average) + '   includes tolerated fresh remainders eaten in the final portion');
   const macroKcal = day.protein * 4 + day.fat * 9 + day.carbs * 4 + day.fibre * 2;
   console.log(`energy from macros (P4/F9/C4/fibre2): ${Math.round(macroKcal)} kcal vs label sum ${Math.round(day.kcal)} kcal (${r1((macroKcal / day.kcal - 1) * 100)}% diff)`);
   console.log(`split by kcal: P ${Math.round(day.protein * 4 / day.kcal * 100)}% · F ${Math.round(day.fat * 9 / day.kcal * 100)}% · C ${Math.round(day.carbs * 4 / day.kcal * 100)}%`);
-  console.log('\n=== Approximate recorded micronutrients: nominal day / reference (men 25-50) ===');
+  console.log('\n=== Approximate recorded micronutrients: base daily average / reference (men 25-50) ===');
   for (const warning of warnings) console.log(warning);
   for (const [key, reference] of Object.entries(REFERENCES)) {
     const value = day[key], coverage = microCoverage[key];

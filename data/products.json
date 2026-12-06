@@ -173,7 +173,7 @@
     "url": "https://www.ah.nl/producten/product/wi54443",
     "nutrition": { "kcal": 900, "protein": 0, "carbs": 0, "sugars": 0, "fat": 100, "satFat": 15.4, "fibre": 0, "salt": 0 },
     "micros": { "vitE_mg": 14.4, "vitK_ug": 60, "ala_g": 0.8 },
-    "notes": "Weighed in grams: 10 g at lunch plus 3 g for browning dinner chicken, 13 g/day total. AH page wi54443 checked 2026-09-20 explicitly labels 819 kcal / 91 g fat per 100 ml. Converted using approximate density 0.91 g/ml to 900 kcal / 100 g fat per 100 g; a 500 ml bottle is approximately 455 g. This is a volume-to-mass conversion, not a claim that the present label is wrong. Micros remain generic per-100 g estimates. Pantry."
+    "notes": "Weighed in grams: 8 g at lunch, plus 4 g at chicken/tofu dinners or 7 g at salmon dinner (87 g/week). AH lists 819 kcal and 91 g fat per 100 ml. Approximate density 0.91 g/ml gives 900 kcal/100 g and 455 g per 500 ml bottle. Micros remain generic estimates."
   },
   {
     "id": "sesamolie",
@@ -184,7 +184,7 @@
     "url": "https://www.ah.nl/producten/product/wi496224",
     "nutrition": { "kcal": 900, "protein": 0, "carbs": 0, "sugars": 0, "fat": 100, "satFat": 15.2, "fibre": 0, "salt": 0 },
     "micros": { "vitE_mg": 1.4, "vitK_ug": 13.6, "ala_g": 0.3 },
-    "notes": "Weighed: 3 g/day stirred in after the heat is turned off. AH page wi496224 checked 2026-09-20 lists 828 kcal, 92 g fat, 14 g saturates per 100 ml; it is NOT identical to the current olive-oil table. Converted with approximate density 0.92 g/ml to 900 kcal, 100 g fat, 15.2 g saturates per 100 g; bottle 250 ml approximately 230 g. Generic micros. The AH page does not verify roasting: a toasted sesame oil is an optional future flavour substitution, not silently assumed to be this product."
+    "notes": "Weighed: 3 g off heat on chicken/tofu nights (18 g/week). AH lists 828 kcal, 92 g fat, 14 g saturates per 100 ml. Approximate density 0.92 g/ml gives 900 kcal, 100 g fat and 15.2 g saturates per 100 g; about 230 g per 250 ml bottle. Generic micros. Roasting is unconfirmed."
   },
   {
     "id": "sojasaus",
@@ -195,7 +195,7 @@
     "url": "https://www.ah.nl/producten/product/wi496227",
     "nutrition": { "kcal": 87, "protein": 9.7, "carbs": 7.4, "sugars": 3.9, "fat": 0, "satFat": 0, "fibre": 0.8, "salt": 9 },
     "micros": {},
-    "notes": "AH wi496227 per-100 ml label rechecked 2026-09-20, unchanged. Dinner uses 2 el (30 ml), contributing 2.7 g salt/day; this is included in the calculated total, unlike extra table salt. Use ordinary soy sauce, not an uncounted swap to ketjap manis. Label notes fermentation alcohol; the difference between label energy and simple P/C/F/fibre arithmetic is not by itself proof of a wrong calorie value. Sodium is derived from label salt by the analysis. Refrigerate after opening according to the bottle."
+    "notes": "AH wi496227 per-100 ml label. Chicken/tofu dinners use 1 el (15 ml), with 1.35 g salt per serving. Use ordinary soy sauce. Fermentation alcohol can contribute to label energy. Sodium derives from label salt. Refrigerate after opening according to the bottle."
   },
   {
     "id": "knoflook",
@@ -206,7 +206,7 @@
     "url": "https://www.ah.nl/producten/product/wi4160",
     "nutrition": { "kcal": 158, "protein": 6.4, "carbs": 31, "sugars": 1, "fat": 0.5, "satFat": 0.1, "fibre": 2.1, "salt": 0.05 },
     "micros": { "vitC_mg": 31.2, "vitB6_mg": 1.24, "selenium_ug": 14.2, "calcium_mg": 181, "iron_mg": 1.7, "potassium_mg": 401 },
-    "notes": "AH wi4160 nutrition rechecked 2026-09-20; generic raw-garlic micros. The pack is sold as 2 bulbs; 80 g usable mass is an estimate, not a verified net edible weight. Kitchen measure assumes one clove = 5 g. Plan uses 1 clove at lunch and 2 at dinner (about 15 g/day, 105 g/week). Two estimated packs cover the week; dry, intact bulbs roll over, subject to condition. Actual clove and bulb size varies."
+    "notes": "AH wi4160 nutrition rechecked 2026-09-20; generic raw-garlic micros. The pack is 2 bulbs, estimated 80 g usable. One clove is modelled as 5 g. One clove each lunch and two on chicken/tofu nights need about 95 g/week. Actual sizes vary."
   },
   {
     "id": "gember",
@@ -217,7 +217,7 @@
     "url": "https://www.ah.nl/producten/product/wi104818",
     "nutrition": { "kcal": 82, "protein": 1.8, "carbs": 16, "sugars": 1.7, "fat": 0.8, "satFat": 0.2, "fibre": 2, "salt": 0.03 },
     "micros": {},
-    "notes": "AH wi104818 label rechecked 2026-09-20, unchanged. Dinner now uses 2 slices, modelled as 10 g/day; 150 g is about 15 servings. Weigh to learn the size of a 5 g slice. Micros are not tracked. Refrigerate according to the product guidance; freeze excess ginger in small portions if it will not keep until used."
+    "notes": "AH wi104818 label rechecked 2026-09-20. Two slices (about 10 g) on chicken/tofu nights use 60 g per week. Micros are unrecorded. Freeze excess in small portions if needed."
   },
   {
     "id": "citroensap",
@@ -262,5 +262,86 @@
     "nutrition": { "kcal": 318, "protein": 12, "carbs": 30, "sugars": 10, "fat": 17, "satFat": 3.3, "fibre": 27, "salt": 0.08 },
     "micros": {},
     "notes": "AH page has no nutrition table; exact Verstegen supplier page checked 2026-09-20 confirms 100% chilli but provides no accessible nutrition values. USDA 'Spices, pepper, red or cayenne' remains a provisional proxy, not verified product nutrition. Modelled serving 0.5 g/day contributes 1.59 kcal. Micros unrecorded. Pantry, lasts about 2 months."
+  },
+  {
+    "id": "magere-melk",
+    "nl": "Magere melk (De Zaanse Hoeve)", "en": "Skim milk",
+    "pack": 1000, "unit": "ml", "packLabel": "1 l", "fresh": true, "price": 0.95,
+    "aisle": "zuivel", "url": "https://www.ah.nl/producten/product/wi448523/de-zaanse-hoeve-magere-melk",
+    "nutrition": { "kcal": 35, "protein": 3.7, "carbs": 4.8, "sugars": 4.8, "fat": 0.1, "satFat": 0.1, "fibre": 0, "salt": 0.13 },
+    "micros": { "calcium_mg": 133, "vitB2_mg": 0.19, "vitB12_ug": 0.47, "iodine_ug": 14.67 },
+    "notes": "Per 100 ml. Calcium and B vitamins from the label. Iodine is a generic estimate from the Voedingscentrum example for semi-skimmed milk."
+  },
+  {
+    "id": "lijnzaad",
+    "nl": "Gebroken lijnzaad (Zonnatura)", "en": "Ground flaxseed",
+    "pack": 400, "unit": "g", "price": 2.15,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi170880/zonnatura-lijnzaad-gebroken",
+    "nutrition": { "kcal": 494, "protein": 22, "carbs": 7.7, "sugars": 1.2, "fat": 37, "satFat": 3.6, "fibre": 23, "salt": 0.14 },
+    "micros": { "ala_g": 20 },
+    "notes": "Branded figures, including ALA. 5 g adds 1 g ALA."
+  },
+  {
+    "id": "linzen",
+    "nl": "Linzen in blik (AH Terra)", "en": "Tinned lentils, drained",
+    "pack": 1, "unit": "st", "packLabel": "blik (130 g uitgelekt)", "gramsPerUnit": 130, "measure": { "label": "blik (130 g uitgelekt)", "per": 1 }, "price": 0.89,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi468585/ah-linzen",
+    "nutrition": { "kcal": 89, "protein": 6.3, "carbs": 13, "sugars": 0.4, "fat": 0.5, "satFat": 0.1, "fibre": 3.8, "salt": 0 },
+    "micros": {},
+    "notes": "The tin is 200 g as sold, 130 g drained. Use a whole tin per lunch. Figures use drained weight."
+  },
+  {
+    "id": "volkorenbrood",
+    "nl": "Volkorenbrood met gejodeerd zout (AH Rond)", "en": "Wholemeal bread with iodised salt",
+    "pack": 385, "unit": "g", "packLabel": "half brood (ca. 11 sneetjes)", "measure": { "label": "sneetjes", "per": 35 }, "price": 0.99,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi487020/ah-rond-volkoren-half",
+    "nutrition": { "kcal": 243, "protein": 14, "carbs": 39, "sugars": 4, "fat": 1.9, "satFat": 0.5, "fibre": 6.9, "salt": 0.9 },
+    "micros": { "iodine_ug": 57.14 },
+    "notes": "AH lists 11 slices of 35 g. Freeze extra slices. Ingredients list iodised salt; iodine is the generic Voedingscentrum estimate of 20 µg per 35 g slice."
+  },
+  {
+    "id": "chocolade",
+    "nl": "Pure chocolade 70% (Lindt)", "en": "70% dark chocolate",
+    "pack": 100, "unit": "g", "price": 4.79,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi196599/excellence-70-pure-chocolade",
+    "nutrition": { "kcal": 566, "protein": 9.5, "carbs": 35, "sugars": 30, "fat": 41, "satFat": 24, "fibre": 0, "salt": 0.02 },
+    "micros": {},
+    "notes": "Regular shelf price. Fibre is unlisted and not included in the estimate."
+  },
+  {
+    "id": "kipdijblokjes",
+    "nl": "Scharrel kipdijfiletblokjes (AH)", "en": "Diced chicken thighs",
+    "pack": 300, "unit": "g", "fresh": true, "price": 3.99,
+    "aisle": "vlees", "url": "https://www.ah.nl/producten/product/wi589124/scharrel-kipdijfiletblokjes",
+    "nutrition": { "kcal": 153, "protein": 18, "carbs": 0.1, "sugars": 0, "fat": 9, "satFat": 3, "fibre": 0, "salt": 0.1 },
+    "micros": { "calcium_mg": 7, "iodine_ug": 6 },
+    "notes": "Raw brand-label macros. Calcium and iodine are approximate raw-chicken values retained from the written plan."
+  },
+  {
+    "id": "tofu",
+    "nl": "Biologische tofu grootverpakking (AH Terra)", "en": "Firm tofu",
+    "pack": 500, "unit": "g", "fresh": true, "price": 1.89,
+    "aisle": "vlees", "url": "https://www.ah.nl/producten/product/wi598995/ah-terra-biologische-tofu-grootverpakking",
+    "nutrition": { "kcal": 113, "protein": 13, "carbs": 0.8, "sugars": 0.5, "fat": 5.9, "satFat": 1, "fibre": 2.1, "salt": 0.01 },
+    "micros": {},
+    "notes": "500 g vacuum pack. Replaces the discontinued 550 g pack with 500 g drained tofu. Same label macros; calcium sulphate is listed but calcium is not quantified."
+  },
+  {
+    "id": "zalm-blik",
+    "nl": "Wilde rode zalm uit blik (John West)", "en": "Tinned wild red salmon",
+    "pack": 1, "unit": "st", "packLabel": "blik (105 g)", "gramsPerUnit": 105, "measure": { "label": "blik (105 g)", "per": 1 }, "price": 5.19,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi1793/john-west-wilde-rode-zalm",
+    "nutrition": { "kcal": 151, "protein": 20, "carbs": 0, "sugars": 0, "fat": 7.8, "satFat": 1.6, "fibre": 0, "salt": 0.9 },
+    "micros": {},
+    "notes": "Whole 105 g tin, 99% salmon. Ready to eat. Vitamin D, EPA/DHA and calcium are not quantified on the product label."
+  },
+  {
+    "id": "erwt-wortel",
+    "nl": "Tuinerwten en wortel (AH, diepvries)", "en": "Frozen peas and carrots",
+    "pack": 750, "unit": "g", "price": 1.39,
+    "aisle": "diepvries", "url": "https://www.ah.nl/producten/product/wi382559/ah-tuinerwt-wortel-vvp",
+    "nutrition": { "kcal": 51, "protein": 2.2, "carbs": 8.4, "sugars": 3.8, "fat": 0, "satFat": 0, "fibre": 4.2, "salt": 0.05 },
+    "micros": {},
+    "notes": "50% carrot, 50% peas; follow the microwave instructions on the pack. No measured micronutrient values are available for this product."
   }
 ]

@@ -4,6 +4,7 @@ const KEY = 'mealplan.v1';
 
 const defaults = () => ({
   days: 7,
+  startDay: null,    // null = start shopping on the device's current weekday
   ticks: {},          // { productId: true }
   extras: [],         // [{ id, name, ticked }]
   aisles: null,       // null = use repo route; otherwise [{ id, name }] is authoritative
@@ -29,6 +30,11 @@ export function save() {
 
 export function setDays(n) {
   state.days = Math.min(31, Math.max(1, Math.round(n) || 1));
+  save();
+}
+
+export function setStartDay(day) {
+  state.startDay = day;
   save();
 }
 

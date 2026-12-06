@@ -1,9 +1,11 @@
 // Shared test suite: runs in Node (`node test/tests.mjs`) and in the browser (test/test.html).
 import {
   SLOTS, weeklyNeeds, packsFor, listRows, totalPrice, perServing,
+  mealsForDay, weekdayIndex,
   aisleDiff, slugify, effectiveAisles, productAisleId,
 } from '../js/calc.js';
 import { buildPrompt } from '../js/prompt.js';
+import { validate } from '../js/data.js';
 
 const results = [];
 function test(name, fn) {
@@ -36,7 +38,54 @@ const meals = {
 };
 
 // ---- calc: needs and packs --------------------------------------------------
-test('SLOTS is the fixed five', () => eq(SLOTS, ['ontbijt', 'lunch', 'diner', 'snack1', 'snack2']));
+test('meal slots follow the order of the day', () => eq(SLOTS, ['ontbijt', 'ochtend', 'lunch', 'snack1', 'diner', 'snack2']));
+
+const rotatingMeals = {
+  ...meals,
+  ochtend: { name: 'Banaan', ingredients: [{ product: 'banaan', amount: 1 }], prep: '' },
+  diner: {
+    rotation: ['kip', 'tofu', 'tofu', 'kip', 'tofu', 'tofu', 'vis'],
+    recipes: {
+      kip: { name: 'Kip', ingredients: [{ product: 'kip', amount: 150 }], prep: '' },
+      tofu: { name: 'Tofu', ingredients: [{ product: 'kwark', amount: 250 }], prep: '' },
+      vis: { name: 'Vis', ingredients: [{ product: 'wees', amount: 1 }], prep: '' },
+    },
+  },
+};
+
+test('local Monday and Sunday select the correct dinner', () => {
+  const monday = weekdayIndex(new Date(2026, 11, 7, 0, 5));
+  const sunday = weekdayIndex(new Date(2026, 11, 6, 23, 55));
+  eq([monday, sunday], [0, 6]);
+  eq(mealsForDay(rotatingMeals, monday).diner.name, 'Kip');
+  eq(mealsForDay(rotatingMeals, sunday).diner.name, 'Vis');
+  eq(mealsForDay(meals, sunday).diner.name, 'Kip 2', 'fixed plans also resolve');
+});
+
+test('shopping includes each scheduled dinner and handles crossing Sunday', () => {
+  const twoDays = weeklyNeeds(rotatingMeals, 2, products, 6);
+  eq([twoDays.kip, twoDays.kwark, twoDays.wees, twoDays.banaan], [450, 500, 1, 6]);
+  const week = weeklyNeeds(rotatingMeals, 7, products, 3);
+  eq([week.kip, week.kwark, week.wees, week.banaan], [1350, 2750, 1, 21]);
+  const eightDays = weeklyNeeds(rotatingMeals, 8, products, 6);
+  eq([eightDays.kip, eightDays.kwark, eightDays.wees, eightDays.banaan], [1500, 3000, 2, 24]);
+  const groups = listRows({ products, meals: rotatingMeals, days: 1, startDay: 6, aisles, productAisle: {}, ticks: {}, extras: [] });
+  eq(groups.flatMap(g => g.rows).find(r => r.id === 'wees')?.need, 1);
+});
+
+test('validation checks the entire dinner rotation, including unused recipes', () => {
+  const m = {
+    ...rotatingMeals,
+    diner: {
+      ...rotatingMeals.diner,
+      rotation: [...rotatingMeals.diner.rotation.slice(0, 6), 'missing-dinner'],
+      recipes: { ...rotatingMeals.diner.recipes, extra: { name: 'Extra', prep: '', ingredients: [{ product: 'missing-product', amount: 1 }] } },
+    },
+  };
+  const errors = validate({ aisles, products, meals: m });
+  eq(errors.some(e => e.includes('missing-dinner')), true);
+  eq(errors.some(e => e.includes('missing-product')), true);
+});
 
 test('weeklyNeeds sums across slots and multiplies by days', () => {
   eq(weeklyNeeds(meals, 7), { kwark: 1750, banaan: 14, kip: 2450 });

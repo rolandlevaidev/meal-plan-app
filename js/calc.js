@@ -1,9 +1,11 @@
 // Pure calculations. No DOM, no storage. Everything here is covered by test/tests.mjs.
 
-export const SLOTS = ['ontbijt', 'lunch', 'diner', 'snack1', 'snack2'];
+export const SLOTS = ['ontbijt', 'ochtend', 'lunch', 'snack1', 'diner', 'snack2'];
 export const SLOT_LABELS = {
-  ontbijt: 'Ontbijt', lunch: 'Lunch', diner: 'Diner', snack1: 'Snack 1', snack2: 'Snack 2',
+  ontbijt: 'Ontbijt', ochtend: 'Tussendoor · ochtend', lunch: 'Lunch',
+  snack1: 'Tussendoor · middag', diner: 'Diner', snack2: 'Toetje',
 };
+export const WEEKDAYS = ['Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag', 'Zondag'];
 export const OVERIG = { id: 'overig', name: 'Overig' };
 
 const round2 = n => Math.round(n * 100) / 100;
@@ -19,16 +21,29 @@ export function servingUnit(product) {
   return product?.measure?.label ?? product.unit;
 }
 
-/** Total amount needed per product (in pack units) for `days` days of the fixed daily plan. */
-export function weeklyNeeds(meals, days, products = []) {
+/** Local day of the week, with Monday at index 0. */
+export function weekdayIndex(date = new Date()) {
+  return (date.getDay() + 6) % WEEKDAYS.length;
+}
+
+/** Resolve the scheduled dinner. Older meal files can still supply a single dinner. */
+export function mealsForDay(meals, day) {
+  const dinner = meals.diner;
+  if (!dinner?.rotation) return meals;
+  return { ...meals, diner: dinner.recipes[dinner.rotation[day]] };
+}
+
+/** Total pack units for consecutive calendar days, beginning on `startDay`. */
+export function weeklyNeeds(meals, days, products = [], startDay = 0) {
   const byId = new Map(products.map(p => [p.id, p]));
   const needs = {};
-  for (const slot of SLOTS) {
-    const meal = meals[slot];
-    if (!meal) continue;
-    for (const ing of meal.ingredients) {
-      const per = measurePer(byId.get(ing.product));
-      needs[ing.product] = (needs[ing.product] || 0) + ing.amount * per * days;
+  for (let offset = 0; offset < days; offset++) {
+    const daily = mealsForDay(meals, (startDay + offset) % WEEKDAYS.length);
+    for (const slot of SLOTS) {
+      for (const ing of daily[slot]?.ingredients ?? []) {
+        const per = measurePer(byId.get(ing.product));
+        needs[ing.product] = (needs[ing.product] || 0) + ing.amount * per;
+      }
     }
   }
   return needs;
@@ -64,8 +79,8 @@ function qtyLabel(packs, pack, unit) {
  * Ticked rows sink to the bottom of their group. Products whose aisle no longer
  * exists, plus free-text extras, land in a trailing "Overig" group.
  */
-export function listRows({ products, meals, days, aisles, productAisle, ticks, extras }) {
-  const needs = weeklyNeeds(meals, days, products);
+export function listRows({ products, meals, days, startDay = 0, aisles, productAisle, ticks, extras }) {
+  const needs = weeklyNeeds(meals, days, products, startDay);
   const byAisle = new Map(aisles.map(a => [a.id, []]));
   const overig = [];
 
@@ -76,7 +91,7 @@ export function listRows({ products, meals, days, aisles, productAisle, ticks, e
     const row = {
       id: p.id, nl: p.nl, en: p.en, url: p.url,
       packs, pack: p.pack, unit: p.unit, need,
-      label: qtyLabel(packs, p.pack, p.unit),
+      label: p.packLabel ? `${packs} × ${p.packLabel}` : qtyLabel(packs, p.pack, p.unit),
       price: round2(packs * p.price),
       ticked: !!ticks[p.id],
     };
