@@ -28,7 +28,7 @@ const rotating = !!meals.diner?.rotation;
 const BANDS = rotating
   ? { kcal: [1950, 2070], protein: [135, 160], fat: [44, 65], fibre: [30, Infinity] }
   : { kcal: [2050, 2130], protein: [180, 200], fat: [55, 65], fibre: [30, Infinity] };
-const KCAL_TARGET = rotating ? 2016 : 2090;
+const KCAL_TARGET = rotating ? 2000 : 2090;
 const MJ = KCAL_TARGET * 4.184 / 1000;
 // Dutch adult male references: vitamins/minerals 2018; fatty acids revised July 2026.
 // References mix recommended intakes and AIs; percentages are not diagnoses.

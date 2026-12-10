@@ -1,6 +1,6 @@
 // Serve the app shell and data from the same precached version.
 // Bump CACHE whenever any file changes so old caches are evicted on activate.
-const CACHE = 'mealplan-v8';
+const CACHE = 'mealplan-v9';
 const ASSETS = [
   './',
   './index.html',

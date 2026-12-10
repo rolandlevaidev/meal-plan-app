@@ -1,6 +1,6 @@
 # Codex project notes
 
-Updated 6 December 2026. Version 0.5.0 replaces the September fixed menu with the weekly rotation in [meal-plan.md](meal-plan.md). The September audit remains historical context and a source for carried-over food records.
+Updated 10 December 2026. Version 0.6.0 uses the orzo lunch and four-dinner rotation in [meal-plan.md](meal-plan.md). The September audit remains historical context and a source for carried-over food records.
 
 ## Sources and precedence
 
@@ -13,9 +13,9 @@ Updated 6 December 2026. Version 0.5.0 replaces the September fixed menu with th
 
 - Small Dutch-language phone web app, intended to be installed on the iPhone home screen and usable offline after initial loading/caching.
 - The plan is described in Claude's notes as Peter's: male, 27, 81 kg at the time, training and cutting. Do not assume those historical details identify the current user or remain current.
-- Six eating occasions: oats, midmorning banana, potato/broccoli/lentil lunch, wholemeal bread with cottage cheese, dinner and skyr dessert. Dinner uses chicken Mon/Thu, tofu Tue/Wed/Fri/Sat, and a whole tin of salmon Sun. The start of the shopping window is selectable and defaults to the current local weekday.
+- Six eating occasions: oats, midmorning banana, smoky tomato orzo, wholemeal bread with cottage cheese, dinner and skyr dessert. Dinner uses chicken Mon/Thu, plant mince Tue/Wed, beans and eggs Fri/Sat and a whole tin of salmon Sun. The shopping window defaults to the current local weekday.
 - Recorded priorities: enjoyable food, simple fresh cooking, few dishes, potatoes preferred over rice, no spinach, and avoiding fresh-food waste. Frozen/pantry products can carry over. Available equipment includes an air fryer, microwave/oven and gas hob. MyProtein Impact Whey vanilla was already owned.
-- Current cooking approach: one microwave bowl at lunch and on salmon night. Chicken and tofu use one pan plus that bowl, with the frozen vegetables cooking in parallel. The 500 g organic tofu SKU replaces a discontinued pack with matching macros.
+- Lunch and each dinner use one pan. Seasoning cooks into the sauce. The couscous soaks in the serving bowl. The user disliked the texture and sticking of plain tofu and the taste of the microwave meals. The 30 g fibre benchmark stays in place. The seven-day menu averages about 2,002 kcal, 137 g protein and 42 g fibre with small fresh remainders.
 - User reported hunger after breakfast, excess fullness from lunch/snack and a huge dinner. Requested roughly 100 kcal/day less, more breakfast and less dinner; explicitly approved removing dinner potatoes and asked for stronger flavour plus a sceptical nutrition audit. Cronometer entries were not exact matches, so do not calibrate the database to their 2,187 kcal / 184 P / 189 C / 65 F report.
 - In December the user reported a weight of about 80 kg and irregular adherence, wanted a little room for extras and meals around 10–20 minutes, and approved tinned oily fish. They explicitly asked to overwrite the active plan. The base daily average is 2,005 kcal and 144.4 g protein. Including small fresh-pack remainders gives 2,016 kcal, 145.6 g protein, 50.1 g fat and 49.6 g fibre. Calories are a plan estimate and do not establish an individual deficit.
 
@@ -24,10 +24,10 @@ Updated 6 December 2026. Version 0.5.0 replaces the September fixed menu with th
 ### Lijst / Boodschappen
 
 - Defaults to seven shopping days; minus/plus controls allow 1–31 days.
-- Resolves each day in the selected window, sums its ingredients in package units and rounds up to whole packs. Each seven-day window uses 300 g diced chicken, 1,000 g tofu, one salmon tin, seven lentil tins and 15 bread slices.
+- Resolves each day in the selected window, sums its ingredients in package units and rounds up to whole packs. Each seven-day window uses 300 g diced chicken, 200 g plant mince, four eggs, two tins of white beans, one tin of salmon and 15 bread slices.
 - Groups products in store-route order: Groente & Fruit, Vlees, Zuivel, Houdbaar, Diepvries by default. Within an aisle, original product order is retained except that checked items move below unchecked items.
 - Each product shows Dutch/English names, total amount needed, pack quantity and calculated price. Header/progress bar show checked-item progress; aisle subtotals and a grand total are displayed.
-- Tapping an item toggles its checkbox. Free-text extras can be added, checked and removed; they appear under Overig and have no price. Products assigned to a missing aisle also fall into Overig.
+- Tapping an item toggles its checkbox. Product rows link to the retailer's pack photo and, on iOS, to the matching AH app product ID. Links are separate from the checkbox. Free-text extras and items assigned to a missing aisle appear in Overig.
 - Nieuwe week asks for confirmation, then clears checkmarks and extras. It preserves the day count and route settings.
 - No inventory or pantry-stock deduction exists. Checking an item does not subtract its price from the total. The list always calculates the full pack requirement from the stored plan, including ingredients already owned.
 
@@ -57,12 +57,12 @@ Updated 6 December 2026. Version 0.5.0 replaces the September fixed menu with th
 - `js/state.js`: saves day count, start-day preference, checkmarks, extras, local route/product assignments and active tab under localStorage key `mealplan.v1`. State is per browser/device, with no account or cloud backup.
 - `js/views/`: list, today and settings. `js/dom.js`: DOM construction and Dutch quantity/euro formatting.
 - `css/app.css`: responsive mobile layout with light/dark themes, warm neutral colours, blue accents, blurred fixed/sticky bars, checkboxes and numbered recipe steps.
-- `sw.js`: keeps the app and data together in a versioned offline cache. Current cache is `mealplan-v8`. Settings reports version `0.5.0`.
+- `sw.js`: keeps the app and data together in a versioned offline cache. Current cache is `mealplan-v9`. Settings reports version `0.6.0`.
 - `manifest.webmanifest` and `icons/` provide installation metadata/icons; `icons/make-icons.py` generates the two PNG icons.
 
 ## Quantity, nutrition and cost conventions
 
-- Without `measure`, ingredient amounts use the product's pack unit (`g`, `ml`, `st`). With `measure: {label, per}`, the amount is a count of that kitchen measure; multiply by `per` to obtain pack units. For example 1 garlic clove = 5 g, 1 tablespoon soy sauce = 15 ml, 2 rice cakes = 18 g.
+- Without `measure`, ingredient amounts use the product's pack unit (`g`, `ml`, `st`). With `measure: {label, per}`, multiply the count by `per` to obtain pack units. For example one garlic clove is 5 g and two teaspoons of soy sauce are 10 ml.
 - Both oils are deliberately weighed in grams, with package sizes converted from bottle volume. Preserve this decision when changing recipes.
 - Nutrition is stored per 100 g/100 ml. For products sold by piece, the analysis uses `gramsPerUnit` (pepper 150 g edible; banana 120 g edible).
 - `fresh` and `gramsPerUnit` support the separate analysis tool; the app itself does not display nutrition or enforce the fresh-food rule.
@@ -70,7 +70,7 @@ Updated 6 December 2026. Version 0.5.0 replaces the September fixed menu with th
 - `tools/analyse.mjs` shares shopping calculations; reports meal/standard-day totals and averages including accepted fresh remainders. `--json` exposes values and missing-product coverage; `--days` accepts 1–31. Exit 1 covers macro bands and fresh leftovers; exit 2 covers invalid arguments. Success does not certify nutritional completeness. Missing micros stay unknown; partial sums are qualified, sodium derives from label salt, EPA/DHA displays in mg. ALA reference uses July 2026 guidance (0.5% energy); selenium UL is 255 µg; total vitamin A RAE is not checked against a retinol-only UL.
 - `tools/ah.mjs` and `tools/usda.mjs` are separate research helpers. The app does not run them or refresh prices/nutrition live. Most recorded AH sourcing is dated 8 September 2026; some figures are estimates/proxies.
 - The analysis defaults to Monday. `--start-day 1..7` uses Monday through Sunday. `schedule` in JSON reports each day, `day` is the standard daily average over the selected period, and `average` includes eligible fresh remainders.
-- Full seven-day pack purchase from zero stock is EUR 112.66 at stored prices, including historical whey pricing. This is a calculation from the product catalog, independent of actual local prices and stock at home.
+- Seven-day shopping costs are based on stored pack prices, including pantry staples and historical whey pricing.
 
 ## Historical notes and outstanding checks
 

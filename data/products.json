@@ -173,7 +173,7 @@
     "url": "https://www.ah.nl/producten/product/wi54443",
     "nutrition": { "kcal": 900, "protein": 0, "carbs": 0, "sugars": 0, "fat": 100, "satFat": 15.4, "fibre": 0, "salt": 0 },
     "micros": { "vitE_mg": 14.4, "vitK_ug": 60, "ala_g": 0.8 },
-    "notes": "Weighed in grams: 8 g at lunch, plus 4 g at chicken/tofu dinners or 7 g at salmon dinner (87 g/week). AH lists 819 kcal and 91 g fat per 100 ml. Approximate density 0.91 g/ml gives 900 kcal/100 g and 455 g per 500 ml bottle. Micros remain generic estimates."
+    "notes": "Weigh in grams. AH lists 819 kcal and 91 g fat per 100 ml. Approximate density 0.91 g/ml gives 900 kcal/100 g and 455 g per 500 ml bottle. Micros are generic estimates."
   },
   {
     "id": "sesamolie",
@@ -184,18 +184,18 @@
     "url": "https://www.ah.nl/producten/product/wi496224",
     "nutrition": { "kcal": 900, "protein": 0, "carbs": 0, "sugars": 0, "fat": 100, "satFat": 15.2, "fibre": 0, "salt": 0 },
     "micros": { "vitE_mg": 1.4, "vitK_ug": 13.6, "ala_g": 0.3 },
-    "notes": "Weighed: 3 g off heat on chicken/tofu nights (18 g/week). AH lists 828 kcal, 92 g fat, 14 g saturates per 100 ml. Approximate density 0.92 g/ml gives 900 kcal, 100 g fat and 15.2 g saturates per 100 g; about 230 g per 250 ml bottle. Generic micros. Roasting is unconfirmed."
+    "notes": "Weigh 2 g to finish the chicken glaze. AH lists 828 kcal, 92 g fat and 14 g saturates per 100 ml. Approximate density 0.92 g/ml gives 900 kcal, 100 g fat and 15.2 g saturates per 100 g; about 230 g per 250 ml bottle. Generic micros."
   },
   {
     "id": "sojasaus",
     "nl": "Sojasaus (AH)", "en": "Soy sauce",
-    "pack": 250, "unit": "ml", "fresh": false, "measure": { "label": "el", "per": 15 },
+    "pack": 250, "unit": "ml", "fresh": false, "measure": { "label": "tl", "per": 5 },
     "price": 1.99, "unitPrice": 7.96, "unitPriceUnit": "l",
     "aisle": "houdbaar",
     "url": "https://www.ah.nl/producten/product/wi496227",
     "nutrition": { "kcal": 87, "protein": 9.7, "carbs": 7.4, "sugars": 3.9, "fat": 0, "satFat": 0, "fibre": 0.8, "salt": 9 },
     "micros": {},
-    "notes": "AH wi496227 per-100 ml label. Chicken/tofu dinners use 1 el (15 ml), with 1.35 g salt per serving. Use ordinary soy sauce. Fermentation alcohol can contribute to label energy. Sodium derives from label salt. Refrigerate after opening according to the bottle."
+    "notes": "AH wi496227 per-100 ml label. Chicken uses 2 tl (10 ml), with 0.9 g salt per serving from soy sauce. Fermentation alcohol can contribute to label energy. Refrigerate after opening according to the bottle."
   },
   {
     "id": "knoflook",
@@ -206,7 +206,7 @@
     "url": "https://www.ah.nl/producten/product/wi4160",
     "nutrition": { "kcal": 158, "protein": 6.4, "carbs": 31, "sugars": 1, "fat": 0.5, "satFat": 0.1, "fibre": 2.1, "salt": 0.05 },
     "micros": { "vitC_mg": 31.2, "vitB6_mg": 1.24, "selenium_ug": 14.2, "calcium_mg": 181, "iron_mg": 1.7, "potassium_mg": 401 },
-    "notes": "AH wi4160 nutrition rechecked 2026-09-20; generic raw-garlic micros. The pack is 2 bulbs, estimated 80 g usable. One clove is modelled as 5 g. One clove each lunch and two on chicken/tofu nights need about 95 g/week. Actual sizes vary."
+    "notes": "AH wi4160 nutrition rechecked 2026-09-20; generic raw-garlic micros. The pack contains 2 bulbs with an estimated 80 g usable. Cloves are modelled at 5 g; actual sizes vary."
   },
   {
     "id": "gember",
@@ -217,7 +217,7 @@
     "url": "https://www.ah.nl/producten/product/wi104818",
     "nutrition": { "kcal": 82, "protein": 1.8, "carbs": 16, "sugars": 1.7, "fat": 0.8, "satFat": 0.2, "fibre": 2, "salt": 0.03 },
     "micros": {},
-    "notes": "AH wi104818 label rechecked 2026-09-20. Two slices (about 10 g) on chicken/tofu nights use 60 g per week. Micros are unrecorded. Freeze excess in small portions if needed."
+    "notes": "AH wi104818 label rechecked 2026-09-20. Two slices (about 10 g) per chicken dinner. Freeze excess in small portions if needed."
   },
   {
     "id": "citroensap",
@@ -228,7 +228,7 @@
     "url": "https://www.ah.nl/producten/product/wi398477",
     "nutrition": { "kcal": 27, "protein": 0.4, "carbs": 2, "sugars": 2, "fat": 0.03, "satFat": 0, "fibre": 0.5, "salt": 0.01 },
     "micros": { "vitC_mg": 40 },
-    "notes": "AH organic bottled lemon juice wi398477 label rechecked 2026-09-20, unchanged, per 100 ml. Salt 10 mg/100 ml = 0.01 g. Now 1 el at lunch plus 1 el at dinner (30 ml/day, 210 ml/week); 250 ml covers about 8 days. Refrigerate after opening and follow the bottle. Vitamin C remains a rough generic proxy, not confirmed for this processed juice. Organic acids contribute energy, so simple P/C/F/fibre arithmetic need not reproduce the label kcal."
+    "notes": "AH organic bottled lemon juice wi398477 label rechecked 2026-09-20, per 100 ml. One tablespoon is 15 ml. Follow the bottle for storage after opening. Vitamin C is a generic estimate. Organic acids contribute energy."
   },
   {
     "id": "paprikapoeder",
@@ -343,5 +343,155 @@
     "nutrition": { "kcal": 51, "protein": 2.2, "carbs": 8.4, "sugars": 3.8, "fat": 0, "satFat": 0, "fibre": 4.2, "salt": 0.05 },
     "micros": {},
     "notes": "50% carrot, 50% peas; follow the microwave instructions on the pack. No measured micronutrient values are available for this product."
+  },
+  {
+    "id": "worteltjes",
+    "nl": "Geschrapte worteltjes grootverpakking (AH)", "en": "Peeled carrots",
+    "pack": 500, "unit": "g", "price": 1.79, "fresh": true,
+    "aisle": "groente", "url": "https://www.ah.nl/producten/product/wi128148/ah-geschrapte-worteltjes-voordeel",
+    "nutrition": { "kcal": 33, "protein": 0.8, "carbs": 5.3, "sugars": 4.2, "fat": 0.3, "satFat": 0.1, "fibre": 2.8, "salt": 0.08 },
+    "micros": { "vitA_ug": 835, "vitC_mg": 3 },
+    "notes": "Vitamin A is a generic raw carrot estimate (USDA SR 170393). Follow the date on the pack. If needed, freeze the later servings after slicing and blanching."
+  },
+  {
+    "id": "uiensnippers",
+    "nl": "Biologische uiensnippers (AH)", "en": "Chopped onion",
+    "pack": 175, "unit": "g", "price": 2.09, "fresh": true,
+    "aisle": "groente", "url": "https://www.ah.nl/producten/product/wi104819/ah-biologisch-uiensnippers",
+    "nutrition": { "kcal": 38, "protein": 1.3, "carbs": 6.3, "sugars": 4.5, "fat": 0.2, "satFat": 0.1, "fibre": 2.7, "salt": 0 },
+    "micros": {},
+    "notes": "Buy for Friday and Saturday. Check the use-by date when doing the weekly shop."
+  },
+  {
+    "id": "rulgehakt",
+    "nl": "Plantaardig rulgehakt (AH Terra)", "en": "Plant-based soy mince",
+    "pack": 200, "unit": "g", "price": 1.99, "fresh": true,
+    "aisle": "vlees", "url": "https://www.ah.nl/producten/product/wi620843/ah-terra-plantaardige-rulgehakt",
+    "nutrition": { "kcal": 104, "protein": 19, "carbs": 3.1, "sugars": 0.9, "fat": 0.4, "satFat": 0.06, "fibre": 5.8, "salt": 0.8 },
+    "micros": { "iron_mg": 3.78, "vitB12_ug": 0.94 },
+    "notes": "Fortified soy mince. One pack covers Tuesday and Wednesday. Contains soy and barley."
+  },
+  {
+    "id": "eieren",
+    "nl": "Biologische eieren S/M/L (AH)", "en": "Organic eggs",
+    "pack": 4, "unit": "st", "packLabel": "doos (4 stuks)", "gramsPerUnit": 45, "price": 1.89, "fresh": true,
+    "aisle": "zuivel", "url": "https://www.ah.nl/producten/product/wi442938/eieren-s-m-l",
+    "nutrition": { "kcal": 131, "protein": 12, "carbs": 0.2, "sugars": 0.2, "fat": 9.1, "satFat": 3, "fibre": 0, "salt": 0.38 },
+    "micros": {},
+    "notes": "45 g edible per egg is an estimate based on the pack. Use all four across the two dinners."
+  },
+  {
+    "id": "parmezaan",
+    "nl": "Geraspte Parmigiano Reggiano (AH)", "en": "Grated Parmesan",
+    "pack": 90, "unit": "g", "price": 3.39, "fresh": true,
+    "aisle": "zuivel", "url": "https://www.ah.nl/producten/product/wi212481/parmigiano-reggiano",
+    "nutrition": { "kcal": 402, "protein": 32, "carbs": 0, "sugars": 0, "fat": 30, "satFat": 20, "fibre": 0, "salt": 1.63 },
+    "micros": { "calcium_mg": 853 },
+    "notes": "Calcium is a generic grated Parmesan estimate (USDA SR 171247), not an AH label value. Freeze later portions if needed."
+  },
+  {
+    "id": "orzo",
+    "nl": "Biologische orzo (AH)", "en": "Orzo",
+    "pack": 500, "unit": "g", "price": 1.89,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi543585/ah-biologisch-orzo",
+    "nutrition": { "kcal": 362, "protein": 12, "carbs": 73, "sugars": 3.9, "fat": 1.9, "satFat": 0.4, "fibre": 2.3, "salt": 0 },
+    "micros": {},
+    "notes": "Weigh dry. The label gives 8–10 minutes in boiling water."
+  },
+  {
+    "id": "tomatenblokjes",
+    "nl": "Tomatenblokjes (AH)", "en": "Canned diced tomatoes",
+    "pack": 400, "unit": "g", "packLabel": "blik (400 g)", "price": 0.45,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi30851/ah-tomatenblokjes",
+    "nutrition": { "kcal": 33, "protein": 1.4, "carbs": 5.6, "sugars": 4, "fat": 0.2, "satFat": 0.04, "fibre": 1.4, "salt": 0.03 },
+    "micros": {},
+    "notes": "Use the juice. Transfer opened leftovers to a covered container and refrigerate for up to two days, or freeze in meal portions."
+  },
+  {
+    "id": "tomatenpuree",
+    "nl": "Tomatenpuree (AH)", "en": "Tomato paste",
+    "pack": 70, "unit": "g", "packLabel": "blik (70 g)", "price": 0.49,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi2226/ah-tomatenpuree",
+    "nutrition": { "kcal": 97, "protein": 4.9, "carbs": 16, "sugars": 13, "fat": 0.5, "satFat": 0.1, "fibre": 4.5, "salt": 0.25 },
+    "micros": {},
+    "notes": "Use 10 g each lunch. Freeze portions for later in the week."
+  },
+  {
+    "id": "paprika-gerookt",
+    "nl": "Gerookt paprikapoeder (Verstegen)", "en": "Smoked paprika",
+    "pack": 35, "unit": "g", "measure": { "label": "tl", "per": 2 }, "price": 2.99,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi234766/verstegen-paprika-gerookt",
+    "nutrition": { "kcal": 319, "protein": 14, "carbs": 19, "sugars": 10, "fat": 13, "satFat": 2.1, "fibre": 35, "salt": 0.18 },
+    "micros": {},
+    "notes": "AH does not publish a nutrition panel for this jar. Uses the plain AH paprika label as a proxy for the small spice portion."
+  },
+  {
+    "id": "zout-gejodeerd",
+    "nl": "Tafelzout met jodium (AH)", "en": "Iodised table salt",
+    "pack": 125, "unit": "g", "price": 0.49,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi173810/ah-tafelzout-met-jodium",
+    "nutrition": { "kcal": 0, "protein": 0, "carbs": 0, "sugars": 0, "fat": 0, "satFat": 0, "fibre": 0, "salt": 98 },
+    "micros": { "iodine_ug": 2250 },
+    "notes": "Label values. The specified quantities are small pinches."
+  },
+  {
+    "id": "honing",
+    "nl": "Vloeibare honing (AH)", "en": "Runny honey",
+    "pack": 350, "unit": "g", "price": 1.49,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi479788/honing",
+    "nutrition": { "kcal": 326, "protein": 0.4, "carbs": 81, "sugars": 81, "fat": 0, "satFat": 0, "fibre": 0, "salt": 0 },
+    "micros": {}
+  },
+  {
+    "id": "komijn",
+    "nl": "Komijn gemalen (AH)", "en": "Ground cumin",
+    "pack": 45, "unit": "g", "price": 0.79,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi570443/ah-komijn-gemalen",
+    "nutrition": { "kcal": 428, "protein": 18, "carbs": 34, "sugars": 2.3, "fat": 22, "satFat": 1.5, "fibre": 11, "salt": 0.43 },
+    "micros": {}
+  },
+  {
+    "id": "couscous",
+    "nl": "Biologische volkoren couscous (AH)", "en": "Wholemeal couscous",
+    "pack": 400, "unit": "g", "price": 1.49,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi525283/volkoren-couscous",
+    "nutrition": { "kcal": 344, "protein": 12, "carbs": 65, "sugars": 3.5, "fat": 2.1, "satFat": 0.4, "fibre": 8.5, "salt": 0 },
+    "micros": {},
+    "notes": "Weigh dry. Steep 45 g in 60 ml boiling water for 5 minutes."
+  },
+  {
+    "id": "cannellini",
+    "nl": "Cannellinibonen (AH Terra, klein blik)", "en": "Canned cannellini beans",
+    "pack": 1, "unit": "st", "packLabel": "blik (125 g uitgelekt)", "gramsPerUnit": 125, "price": 0.99,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi471751/ah-terra-cannellini-bonen",
+    "nutrition": { "kcal": 103, "protein": 6.8, "carbs": 13, "sugars": 0.7, "fat": 1.2, "satFat": 0.5, "fibre": 6.5, "salt": 0 },
+    "micros": {},
+    "notes": "One 200 g tin contains 125 g drained beans."
+  },
+  {
+    "id": "dijon",
+    "nl": "Dijonmosterd (Maille)", "en": "Dijon mustard",
+    "pack": 215, "unit": "g", "price": 2.19,
+    "aisle": "houdbaar", "url": "https://www.ah.nl/producten/product/wi124803/maille-dijonmosterd",
+    "nutrition": { "kcal": 151, "protein": 7, "carbs": 3.5, "sugars": 1.9, "fat": 11, "satFat": 0.6, "fibre": 0, "salt": 4.9 },
+    "micros": {},
+    "notes": "Fibre is not declared and is excluded from the estimate. Refrigerate after opening."
+  },
+  {
+    "id": "paprika-diepvries",
+    "nl": "Paprikablokjes (AH, diepvries)", "en": "Frozen diced mixed peppers",
+    "pack": 450, "unit": "g", "price": 1.89,
+    "aisle": "diepvries", "url": "https://www.ah.nl/producten/product/wi582544/paprikablokjes",
+    "nutrition": { "kcal": 26, "protein": 1, "carbs": 4.5, "sugars": 3.5, "fat": 0, "satFat": 0, "fibre": 2, "salt": 0.03 },
+    "micros": {}
+  },
+  {
+    "id": "sperziebonen",
+    "nl": "Sperziebonen gebroken (AH, diepvries)", "en": "Frozen cut green beans",
+    "pack": 450, "unit": "g", "price": 1.19,
+    "aisle": "diepvries", "url": "https://www.ah.nl/producten/product/wi226498/gebroken-sperziebonen-fijn",
+    "nutrition": { "kcal": 32, "protein": 1.9, "carbs": 3.8, "sugars": 0.9, "fat": 0.1, "satFat": 0, "fibre": 3.9, "salt": 0.03 },
+    "micros": {},
+    "notes": "Cook from frozen. The pack gives 8–10 minutes once the water is boiling."
   }
 ]

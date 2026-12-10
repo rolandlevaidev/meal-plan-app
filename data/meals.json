@@ -21,22 +21,25 @@
     "prep": "Neem de banaan tussen ontbijt en lunch."
   },
   "lunch": {
-    "name": "Aardappelkom met broccoli en citroenlinzen",
+    "name": "Gerookte tomatenorzo met Parmezaan",
     "time": "15–20 min",
     "ingredients": [
-      { "product": "aardappelen", "amount": 140 },
-      { "product": "broccoli", "amount": 200 },
-      { "product": "linzen", "amount": 1 },
-      { "product": "olijfolie", "amount": 8 },
+      { "product": "olijfolie", "amount": 5 },
       { "product": "knoflook", "amount": 1 },
-      { "product": "paprikapoeder", "amount": 1 },
-      { "product": "oregano", "amount": 1 },
-      { "product": "citroensap", "amount": 1 }
+      { "product": "tomatenpuree", "amount": 10 },
+      { "product": "paprika-gerookt", "amount": 1 },
+      { "product": "orzo", "amount": 65 },
+      { "product": "tomatenblokjes", "amount": 100 },
+      { "product": "worteltjes", "amount": 70 },
+      { "product": "zout-gejodeerd", "amount": 0.35 },
+      { "product": "broccoli", "amount": 60 },
+      { "product": "parmezaan", "amount": 10 }
     ],
     "prep": [
-      "Snijd de aardappel klein. Doe de blokjes met een scheutje water in een magnetronkom. Dek losjes af en verwarm tot ze zacht zijn.",
-      "Doe de bevroren broccoli erbij. Verwarm volgens de verpakking en roer halverwege om.",
-      "Giet het blik linzen af en doe de linzen erbij. Roer de olie, fijngehakte knoflook, paprikapoeder, oregano en citroen erdoor. Warm zo nodig kort door en eet uit dezelfde kom."
+      "Snijd de worteltjes in dunne plakjes. Bak de fijngehakte knoflook en tomatenpuree kort in de olie in een diepe koekenpan. Roer het gerookte paprikapoeder er ongeveer 20 sec door.",
+      "Voeg orzo, tomatenblokjes, wortel, zout en ca. 130 ml water toe. Breng aan de kook en laat zachtjes pruttelen. Roer geregeld en voeg een scheut water toe als de saus te dik wordt.",
+      "Voeg na ca. 5 min de bevroren broccoli toe. Laat nog ca. 4–5 min zacht koken tot de orzo en groente gaar zijn. Roer de Parmezaan er van het vuur af door.",
+      "Voor de week: bewaar geopende tomatenblokjes afgedekt buiten het blik maximaal twee dagen in de koelkast. Vries porties voor later in. Vries ook de tomatenpuree voor latere lunches in porties in."
     ]
   },
   "snack1": {
@@ -49,64 +52,89 @@
     "prep": "Besmeer twee boterhammen met hüttenkäse. Neem ze tussen lunch en diner. Vries de rest van het brood in porties in."
   },
   "diner": {
-    "rotation": ["kip", "tofu", "tofu", "kip", "tofu", "tofu", "zalm"],
+    "rotation": ["kip", "rulgehakt", "rulgehakt", "kip", "bonen-ei", "bonen-ei", "zalm"],
     "recipes": {
       "kip": {
-        "name": "Citroen-gemberkip met erwt en wortel",
+        "name": "Sticky gember-sojakip met paprika en sperziebonen",
         "time": "15–20 min",
         "ingredients": [
-          { "product": "erwt-wortel", "amount": 200 },
-          { "product": "olijfolie", "amount": 4 },
+          { "product": "olijfolie", "amount": 5 },
           { "product": "kipdijblokjes", "amount": 150 },
-          { "product": "knoflook", "amount": 2 },
+          { "product": "sperziebonen", "amount": 80 },
+          { "product": "paprika-diepvries", "amount": 120 },
+          { "product": "knoflook", "amount": 1 },
           { "product": "gember", "amount": 2 },
           { "product": "chilivlokken", "amount": 1 },
-          { "product": "sojasaus", "amount": 1 },
-          { "product": "sesamolie", "amount": 3 },
+          { "product": "sojasaus", "amount": 2 },
+          { "product": "honing", "amount": 5 },
+          { "product": "sesamolie", "amount": 2 },
           { "product": "citroensap", "amount": 1 }
         ],
         "prep": [
-          "Zet de diepvriesgroente in een magnetronkom. Kook volgens de verpakking en giet af.",
-          "Bak intussen de kipblokjes in de olijfolie, ca. 9 min. Keer regelmatig. Controleer 75 °C gedurende 30 seconden in het dikste stukje en bak zo nodig langer.",
-          "Bak fijngehakte knoflook, geraspte gember en chili 30 sec mee. Schep de sojasaus en groente erdoor. Zet het vuur uit en voeg sesamolie en citroen toe. Serveer in de magnetronkom.",
+          "Bak de kipblokjes in de olie op middelhoog vuur tot ze rondom kleuren, ca. 4–5 min. Voeg bevroren sperziebonen en een kleine scheut water toe. Laat het water met deksel aan de kook komen en laat ca. 5 min zacht koken.",
+          "Voeg de paprikablokjes toe en bak zonder deksel nog 4–5 min tot de groente gaar is en het vocht verdampt is. Controleer 75 °C gedurende 30 seconden in het dikste kipstukje en bak zo nodig langer.",
+          "Bak fijngehakte knoflook, geraspte gember en chili 30 sec mee. Voeg sojasaus en honing toe en laat al omscheppend kort inkoken tot alles bedekt is. Zet het vuur uit en voeg sesamolie en citroen toe.",
           "Koop je beide porties tegelijk? Vries wat je later nodig hebt meteen in volgens het pak en ontdooi in de koelkast."
         ]
       },
-      "tofu": {
-        "name": "Citroen-gembertofu met erwt en wortel",
-        "time": "10–15 min",
+      "rulgehakt": {
+        "name": "Smoky couscous met plantaardig rulgehakt en paprika",
+        "time": "12–15 min",
         "ingredients": [
-          { "product": "erwt-wortel", "amount": 200 },
-          { "product": "olijfolie", "amount": 4 },
-          { "product": "tofu", "amount": 250 },
-          { "product": "knoflook", "amount": 2 },
-          { "product": "gember", "amount": 2 },
+          { "product": "couscous", "amount": 45 },
+          { "product": "olijfolie", "amount": 9 },
+          { "product": "paprika-diepvries", "amount": 100 },
+          { "product": "rulgehakt", "amount": 100 },
+          { "product": "knoflook", "amount": 1 },
+          { "product": "paprika-gerookt", "amount": 1 },
+          { "product": "komijn", "amount": 1 },
           { "product": "chilivlokken", "amount": 1 },
-          { "product": "sojasaus", "amount": 1 },
-          { "product": "sesamolie", "amount": 3 },
-          { "product": "citroensap", "amount": 1 }
+          { "product": "tomatenblokjes", "amount": 150 }
         ],
         "prep": [
-          "Zet de diepvriesgroente in een magnetronkom. Kook volgens de verpakking en giet af.",
-          "Laat intussen de tofu uitlekken en breek een half blok in stukken boven de pan. Bak in de olijfolie tot de randjes bruin zijn, ca. 3–5 min.",
-          "Bak fijngehakte knoflook, geraspte gember en chili 30 sec mee. Schep de sojasaus en groente erdoor. Zet het vuur uit en voeg sesamolie en citroen toe. Serveer in de magnetronkom.",
-          "Open op dinsdag en vrijdag een pak. Bewaar de tweede helft afgedekt volgens het pak en gebruik die op woensdag of zaterdag."
+          "Giet 60 ml kokend water over de couscous in je eetkom. Dek 5 min af met een bord en maak de korrels los met een vork.",
+          "Bak de paprika in de olie tot het meeste vocht weg is. Bak het rulgehakt 4 min mee. Voeg fijngehakte knoflook, gerookt paprikapoeder, komijn en chili toe en bak 20–30 sec mee.",
+          "Roer de tomatenblokjes erdoor en laat een paar minuten inkoken. Schep over de couscous. Bewaar het overgebleven gehakt van dinsdag afgedekt in de koelkast volgens het pak en gebruik het woensdag."
+        ]
+      },
+      "bonen-ei": {
+        "name": "Witte bonen met ei, broccoli en citroen-dijon",
+        "time": "15–20 min",
+        "ingredients": [
+          { "product": "olijfolie", "amount": 7 },
+          { "product": "uiensnippers", "amount": 80 },
+          { "product": "broccoli", "amount": 125 },
+          { "product": "knoflook", "amount": 1 },
+          { "product": "cannellini", "amount": 1 },
+          { "product": "zout-gejodeerd", "amount": 0.25 },
+          { "product": "eieren", "amount": 2 },
+          { "product": "dijon", "amount": 7 },
+          { "product": "citroensap", "amount": 1 },
+          { "product": "parmezaan", "amount": 10 }
+        ],
+        "prep": [
+          "Bak de uiensnippers 3 min in de olie. Voeg de bevroren broccoli en een scheut water toe. Dek af en laat ongeveer 4 min garen.",
+          "Roer fijngehakte knoflook, uitgelekte bonen en een klein snufje zout erdoor. Maak twee kuiltjes, breek de eieren erin en dek weer af. Gaar zachtjes tot de eieren gestold zijn, ca. 5–7 min.",
+          "Roer de mosterd en het citroensap door de bonen rondom de eieren. Strooi de Parmezaan erover. Bewaar de uiensnippers die vrijdag overblijven volgens het pak. Voeg de resterende 15 g zaterdag toe."
         ]
       },
       "zalm": {
-        "name": "Zalm uit blik met citroen, erwt en wortel",
-        "time": "8–12 min",
+        "name": "Zalm uit blik in pittige tomaten-knoflooksaus",
+        "time": "10–15 min",
         "ingredients": [
-          { "product": "erwt-wortel", "amount": 200 },
-          { "product": "zalm-blik", "amount": 1 },
           { "product": "olijfolie", "amount": 7 },
-          { "product": "citroensap", "amount": 1 },
+          { "product": "paprika-diepvries", "amount": 100 },
+          { "product": "knoflook", "amount": 1 },
           { "product": "chilivlokken", "amount": 1 },
+          { "product": "oregano", "amount": 1 },
+          { "product": "tomatenblokjes", "amount": 200 },
+          { "product": "zalm-blik", "amount": 1 },
+          { "product": "citroensap", "amount": 1 },
           { "product": "volkorenbrood", "amount": 1 }
         ],
         "prep": [
-          "Kook de diepvriesgroente volgens de verpakking in een magnetronkom. Giet af.",
-          "Maak de zalm uit het hele blik los met een vork en schep door de groente. Roer de olijfolie, citroen en chili erdoor. Eet uit de kom met een boterham erbij."
+          "Bak de bevroren paprika 3–5 min in de olie. Roer fijngehakte knoflook, chili en oregano er kort door. Voeg de tomatenblokjes toe en laat de saus enkele minuten inkoken.",
+          "Verdeel de zalm uit het hele blik met een vork in stukken. Schep door de saus en warm kort door. Voeg van het vuur af citroensap toe. Serveer met een geroosterde boterham om te dippen."
         ]
       }
     }

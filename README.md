@@ -3,6 +3,10 @@
 A small iOS home-screen web app (plain HTML/CSS/JS, no build step) with a weekly dinner rotation,
 a shopping list ordered along your store route, and offline support.
 
+In **Lijst**, tap **Foto ↗** to view the exact pack on the retailer's website. On iPhone and iPad,
+**AH-app ↗** asks the installed Albert Heijn app to open the same product ID. Use the web link
+if the phone does not open the app. Tap the product row to check it off.
+
 ## Files
 
 | Path | Purpose |

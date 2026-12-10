@@ -4,6 +4,11 @@ import { state, toggleTick, addExtra, toggleExtra, removeExtra, newWeek, setStar
 
 let confirmingNewWeek = false;
 
+export function ahAppUrl(url) {
+  const match = /^https:\/\/www\.ah\.nl\/producten\/product\/(wi\d+)(?:[/?#]|$)/.exec(url);
+  return match ? `appie://producten/product/${match[1]}/` : null;
+}
+
 function groupsFor(data, now) {
   const aisles = effectiveAisles(data.aisles, state.aisles);
   return listRows({
@@ -77,13 +82,22 @@ export function renderList({ data, now, rerender }) {
 function renderItem(r, rerender) {
   const onTick = () => { r.extra ? toggleExtra(r.id) : toggleTick(r.id); rerender(); };
   const sub = r.extra ? null : el('span', { class: 'is' }, r.en, ' · nodig ', el('b', {}, fmtQty(r.need, r.unit)));
-  const right = r.extra
-    ? el('button', { class: 'ix', 'aria-label': 'Verwijderen', onclick: e => { e.stopPropagation(); removeExtra(r.id); rerender(); } }, '×')
-    : el('span', { class: 'ip' }, fmtPrice(r.price), el('i', {}, r.label));
-  return el('div', { class: 'item', role: 'checkbox', 'aria-checked': r.ticked ? 'true' : 'false', tabindex: 0,
-      onclick: onTick, onkeydown: e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); onTick(); } } },
+  const tick = el('button', { type: 'button', class: 'item-tick', role: 'checkbox',
+      'aria-checked': String(r.ticked), onclick: onTick },
     el('span', { class: 'bx', 'aria-hidden': true }, r.ticked ? '✓' : ''),
     el('span', { class: 'im' }, el('span', { class: 'ib' }, r.nl), sub),
-    right,
+    r.extra ? null : el('span', { class: 'ip' }, fmtPrice(r.price), el('i', {}, r.label)),
   );
+  if (r.extra) return el('div', { class: 'item' }, tick,
+    el('button', { type: 'button', class: 'ix', 'aria-label': `Verwijder ${r.nl}`,
+      onclick: () => { removeExtra(r.id); rerender(); } }, '×'));
+
+  const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const appUrl = iOS ? ahAppUrl(r.url) : null;
+  return el('div', { class: 'item' }, tick,
+    el('div', { class: 'product-links' },
+      el('a', { href: r.url, target: '_blank', rel: 'noopener', 'aria-label': `Bekijk productfoto: ${r.nl}` }, 'Foto ↗'),
+      appUrl ? el('a', { href: appUrl, 'aria-label': `Open in de AH-app: ${r.nl}` }, 'AH-app ↗') : null,
+    ));
 }

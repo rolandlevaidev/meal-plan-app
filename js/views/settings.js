@@ -3,7 +3,7 @@ import { effectiveAisles, productAisleId, aisleDiff, slugify } from '../calc.js'
 import { buildPrompt } from '../prompt.js';
 import { state, setAisles, setProductAisle, resetRoute } from '../state.js';
 
-export const APP_VERSION = '0.5.0';
+export const APP_VERSION = '0.6.0';
 
 let deleting = null;        // aisle id whose delete confirmation is open
 let confirmingReset = false;
